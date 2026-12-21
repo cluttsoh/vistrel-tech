@@ -61,15 +61,39 @@ const proShared: [string, string][] = [
   ['Operating', '−20 to 45 °C, 10 to 60% RH'],
   ['Control system', 'NovaStar processor'],
 ];
+// Vistrel Wall Tour: portable / rental
+const tourHead = [['P1.9', 'VW-T19'], ['P2.6', 'VW-T26']];
+const tourRows: [string, ...string[]][] = [
+  ['Pixel pitch', '1.9 mm', '2.6 mm'],
+  ['LED options', 'HOB or IMD', 'SMD'],
+  ['Module resolution', '128 × 128', '96 × 96'],
+  ['Panel resolution', '256 × 256', '192 × 192'],
+  ['Pixel density (px/m²)', '262,144', '147,456'],
+  ['Brightness', '800 to 1500 nits', '800 to 1200 nits'],
+  ['Viewing angle (H / V)', 'Up to 170° / 170°', '160° / 120°'],
+  ['Contrast', '5,000:1 to 10,000:1', '5,000:1 to 8,000:1'],
+  ['Power, max / average (W/m²)', '450 to 600 / 150 to 200', '450 to 580 / 150 to 200'],
+  ['Panel weight', '6.4 to 6.6 kg', '6 kg'],
+];
+const tourShared: [string, string][] = [
+  ['Panel size', '500 × 500 × 71 mm'],
+  ['Module size', '250 × 250 mm (2 × 2 per panel)'],
+  ['Shaped add-on panels', 'Triangle, quarter-round, half-width and curved'],
+  ['Refresh rate', '3840 Hz or higher (7680 Hz options)'],
+  ['Input voltage', 'AC 100 to 240 V, 50/60 Hz'],
+  ['Rating', 'IP50, indoor'],
+  ['Certifications', 'CE, FCC, ETL'],
+  ['Control system', 'NovaStar processor, CAT5'],
+];
 ---
-<Base title="LED walls" description="Vistrel Wall Essential and Vistrel Wall Pro: modular indoor LED walls for stages, sanctuaries, gyms, lobbies and event spaces, driven by a NovaStar processor and your presentation software.">
+<Base title="LED walls" description="Vistrel Wall Essential, Wall Pro and Wall Tour: modular indoor LED walls for stages, sanctuaries, gyms, lobbies and event spaces, driven by a NovaStar processor and your presentation software.">
   <section class="dark page-hero">
     <div class="glow" style="background:#9b4dff;left:-240px;top:-260px"></div>
     <div class="wrap">
       <img src="/brand/Vistrel_Display_Full_Color_Dark.svg" alt="Vistrel Display" style="height:44px;width:auto;margin-bottom:34px" />
       <span class="eyebrow">Modular indoor LED walls · P1.5 to P3.9</span>
       <h1>Vistrel LED walls</h1>
-      <p class="lead">LED walls for stages, sanctuaries, gyms, lobbies and event spaces. Two lines, one goal: a bright, seamless picture that fits your room.</p>
+      <p class="lead">LED walls for stages, sanctuaries, gyms, lobbies and event spaces. Three lines, one goal: a bright, seamless picture that fits your room, whether it stays up for years or moves every weekend.</p>
       <div class="btn-row">
         <a href="/contact/?topic=walls" class="btn btn-primary">Plan a wall with us</a>
         <a href="#compare" class="btn btn-ghost">Compare the lines</a>
@@ -82,9 +106,9 @@ const proShared: [string, string][] = [
     <div class="wrap">
       <div class="center" style="margin-bottom:44px">
         <span class="eyebrow">Choose your line</span>
-        <h2>Two walls, built for different rooms</h2>
+        <h2>Three walls, built for different rooms</h2>
       </div>
-      <div class="grid g2">
+      <div class="grid g3 lines">
         <div class="card line">
           <span class="badge">Most popular</span>
           <div class="line-img"><img src="/images/we_pair_white.webp" alt="Vistrel Wall Essential panels" loading="lazy" /></div>
@@ -114,6 +138,21 @@ const proShared: [string, string][] = [
           </ul>
           <div class="codes">VW-P15 · VW-P19 · VW-P26 · VW-P29</div>
           <a href="#pro-specs" class="more">Pro specifications →</a>
+        </div>
+        <div class="card line">
+          <span class="badge tour">Portable</span>
+          <div class="line-img"><img src="/images/wt_exploded.webp" alt="Vistrel Wall Tour panel" loading="lazy" /></div>
+          <h3>Vistrel Wall Tour</h3>
+          <div class="pitch">P1.9 · P2.6</div>
+          <p>For churches that take down and rebuild their wall often, and for rental and event teams. Rugged 500 × 500 panels that travel in road cases, curve, and add creative shapes.</p>
+          <ul class="check">
+            <li>Quick-connect 500 × 500 mm panels</li>
+            <li>Ships and stores in road cases</li>
+            <li>Curves, corners and shaped add-on panels</li>
+            <li>HOB protection on P1.9 for hands-on setups</li>
+          </ul>
+          <div class="codes">VW-T19 · VW-T26</div>
+          <a href="#tour" class="more">Tour details →</a>
         </div>
       </div>
     </div>
@@ -200,12 +239,39 @@ const proShared: [string, string][] = [
     </div>
   </section>
 
+
+  <section class="section" id="tour">
+    <div class="wrap">
+      <span class="eyebrow">Vistrel Wall Tour</span>
+      <h2>A wall that goes where you go</h2>
+      <p class="lead">Built for portable churches, rooms that change every week, conferences and the rental market. Panels lock together fast, pack into road cases and build flat, curved or creative walls.</p>
+      <div class="tour-hero"><img src="/images/wt_curves.webp" alt="Vistrel Wall Tour panels built into curved shapes" loading="lazy" width="1613" height="578" /></div>
+      <div class="grid g3" style="margin-top:28px">
+        <div class="card">
+          <div class="tour-img"><img src="/images/wt_exploded.webp" alt="Tour panel with removable power box" loading="lazy" /></div>
+          <h3>Quick to build, quick to service</h3>
+          <p>Pin connections lock panels together fast. The power box and modules come apart for easy service on the road.</p>
+        </div>
+        <div class="card">
+          <div class="tour-img"><img src="/images/wt_shape.webp" alt="Triangle add-on panel joined to a Tour panel" loading="lazy" /></div>
+          <h3>Creative shapes</h3>
+          <p>Triangle, quarter-round, half-width and curved add-on panels build letters, crosses, arches and stage features.</p>
+        </div>
+        <div class="card">
+          <div class="tour-img"><img src="/images/wt_cabinet.webp" alt="Back of a Tour panel" loading="lazy" /></div>
+          <h3>Tough and camera-ready</h3>
+          <p>A strong, light cabinet, HOB-protected LEDs on P1.9, 3840 Hz or higher refresh with 7680 Hz options, and contrast up to 10,000:1.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap">
       <div class="center" style="margin-bottom:44px">
         <span class="eyebrow">How it connects</span>
         <h2>Runs from the software you already use</h2>
-        <p class="lead">Both lines work the same way. Send video from the computer that runs your service, and a NovaStar processor maps it across every panel, so your lyrics, sermon slides and video play exactly as you built them.</p>
+        <p class="lead">All three lines work the same way. Send video from the computer that runs your service, and a NovaStar processor maps it across every panel, so your lyrics, sermon slides and video play exactly as you built them.</p>
       </div>
       <div class="chain">
         <div class="card">
@@ -264,6 +330,23 @@ const proShared: [string, string][] = [
     </div>
   </section>
 
+
+  <section class="section soft" id="tour-specs" style="padding-top:0">
+    <div class="wrap">
+      <h2>Vistrel Wall Tour</h2>
+      <div class="table-scroll" style="margin-top:28px">
+        <table class="specs">
+          <thead><tr><th>Model</th>{tourHead.map(([p, c]) => <th>{p}<small>{c}</small></th>)}</tr></thead>
+          <tbody>
+            {tourRows.map(([k, ...v]) => <tr><td>{k}</td>{v.map((x) => <td>{x}</td>)}</tr>)}
+            {tourShared.map(([k, v]) => <tr><td>{k}</td><td colspan="2">{v}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Specifications are for reference only and may change without notice. Values vary by LED option. Power figures ±15%.</p>
+    </div>
+  </section>
+
   <CTA title="Planning a stage or lobby wall?" text="Send us the wall size and the room, and we'll suggest a line, a pixel pitch, a layout and a quote." />
 </Base>
 
@@ -281,6 +364,12 @@ const proShared: [string, string][] = [
   .ess-img img { width: 100%; height: auto; }
   .badge { position: absolute; top: 26px; right: 26px; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; background: var(--cyan); color: var(--midnight); }
   .badge.pro { background: var(--violet); color: #fff; }
+  .badge.tour { background: var(--magenta); color: #fff; }
+  .tour-hero { margin-top: 32px; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
+  .tour-hero img { width: 100%; height: auto; }
+  .tour-img { height: 170px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+  .tour-img img { max-height: 100%; width: auto; }
+  .lines .line { padding: 28px; }
   .chain { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 18px; align-items: center; }
   .arrow { font-size: 2rem; color: var(--cyan); font-family: var(--head); }
   @media (max-width: 860px) { .chain { grid-template-columns: 1fr; } .arrow { transform: rotate(90deg); justify-self: center; } }
