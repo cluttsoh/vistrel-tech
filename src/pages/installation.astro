@@ -17,6 +17,7 @@ const steps = [
       <h1>From first idea to first Sunday</h1>
       <p class="lead">A great screen in the wrong spot is a wasted screen. We help you plan the right setup, install it properly and get your team confident running it.</p>
       <div class="btn-row"><a href="/contact/?topic=installation" class="btn btn-primary">Talk to us about your space</a></div>
+      <div class="hero-photo"><img src="/images/install/stage-hung.webp" alt="A large LED wall flown above a church stage during installation" width="1600" height="1000" /></div>
     </div>
   </section>
 
@@ -30,6 +31,20 @@ const steps = [
             <p>{b}</p>
           </div>
         ))}
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section dark">
+    <div class="wrap">
+      <span class="eyebrow">From our installs</span>
+      <h2 style="margin-bottom:36px">Real rooms, real walls</h2>
+      <div class="gallery">
+        <figure class="big"><img src="/images/install/stage-frame.webp" alt="LED wall frame and modules going up on a church stage" loading="lazy" width="1600" height="1000" /><figcaption>The frame goes up and every panel is wired and mapped.</figcaption></figure>
+        <figure><img src="/images/install/stage-test.webp" alt="Full-stage LED wall showing colour test bars" loading="lazy" width="1600" height="1000" /><figcaption>Colour and brightness checked across the whole wall.</figcaption></figure>
+        <figure><img src="/images/install/worship-room.webp" alt="LED wall being mapped in a worship room" loading="lazy" width="1600" height="1000" /><figcaption>Each panel mapped in the processor before the first service.</figcaption></figure>
+        <figure class="big"><img src="/images/install/wall-gym.webp" alt="Wall-mounted LED display in a church gym" loading="lazy" width="1600" height="1000" /><figcaption>Wall-mounted in a gym for games, events and announcements.</figcaption></figure>
       </div>
     </div>
   </section>
@@ -65,5 +80,12 @@ const steps = [
 </Base>
 
 <style>
+  .hero-photo { margin-top: 56px; border-radius: 18px; overflow: hidden; border: 1px solid var(--midnight-line); }
+  .hero-photo img { width: 100%; height: auto; }
+  .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .gallery figure { margin: 0; border-radius: 14px; overflow: hidden; background: var(--midnight-2); border: 1px solid var(--midnight-line); }
+  .gallery img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+  .gallery figcaption { padding: 14px 18px; font-size: .92rem; }
+  @media (max-width: 760px) { .gallery { grid-template-columns: 1fr; } }
   .num { font-family: var(--head); font-weight: 800; font-size: 2.2rem; background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 10px; }
 </style>
