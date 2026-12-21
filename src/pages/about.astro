@@ -1,0 +1,102 @@
+---
+import Base from '../layouts/Base.astro';
+import CTA from '../components/CTA.astro';
+
+const risks = [
+  'Spec sheets that promise more than the panel delivers',
+  'Spare parts that are hard to find a year later',
+  'No one nearby to call when something stops working',
+  'Freight, customs and power surprises after you pay',
+];
+
+const work = [
+  ['Proven manufacturers only', 'We partner only with established factories that have a track record and real quality systems. We compare their panels side by side before any of them earns a Vistrel name.'],
+  ['Tested before we offer it', 'Every product line goes through hands-on testing: brightness and color, flicker on camera, heat, long run times and how easy it is to service. If it doesn\'t pass, we don\'t sell it.'],
+  ['Certified for safe use', 'Our panels carry recognized safety and electrical certifications, such as CE, FCC and ETL, so they belong in a public building full of people.'],
+  ['One standard, one name', 'Every product gets a Vistrel name and spec sheet. If we ever change where a panel is made, the name and the quality bar stay the same.'],
+  ['Shipping and import handled', 'We handle freight, customs and delivery to your door. The quote you approve is the price you pay.'],
+  ['Parts and people here', 'We keep spare modules and parts on hand, and when you need help you call us, not a factory on the other side of the world.'],
+];
+
+const promise = [
+  'Honest specs that match what shows up at your door',
+  'Clear quotes with no hidden freight or import fees',
+  'Help planning the room, installing and training your team',
+  'A real person to call after the sale',
+];
+---
+<Base title="About us" description="Vistrel Visual sources, tests and stands behind professional LED screens for churches and small businesses, so you get great screens without the risk of buying from overseas factories yourself.">
+  <section class="dark page-hero">
+    <div class="glow" style="background:#3b6bff;left:-240px;top:-260px"></div>
+    <div class="wrap">
+      <span class="eyebrow">About Vistrel</span>
+      <h1>We do the hard part, so you don't have to</h1>
+      <p class="lead">Vistrel Visual brings professional LED screens to churches and small businesses. We find the best panels, put them through rigorous testing and stand behind every one, so you get great screens without the risk of sourcing them yourself.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">The problem</span>
+        <h2>Buying LED direct is a gamble</h2>
+        <p>Almost every LED panel in the world is built by overseas factories. Buying direct can look cheaper online, but the risk lands on you:</p>
+        <ul class="check">
+          {risks.map((r) => <li>{r}</li>)}
+        </ul>
+        <p>Most churches and small businesses don't have the time, the engineers or the contacts to tell a good factory from a bad one. That's the work we do for you.</p>
+      </div>
+      <div class="photo"><img src="/images/ra_cabinet.webp" alt="A Vistrel LED wall panel, back and front" loading="lazy" /></div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:48px">
+        <span class="eyebrow">What we do for you</span>
+        <h2>Every screen is chosen, tested and backed</h2>
+      </div>
+      <div class="grid g3">
+        {work.map(([t, b], i) => (
+          <div class="card">
+            <div class="num">{String(i + 1).padStart(2, '0')}</div>
+            <h3>{t}</h3>
+            <p>{b}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="photo pic"><img src="/images/install/wall-gym.webp" alt="A Vistrel LED wall in a church gym" loading="lazy" width="1600" height="1000" /></div>
+      <div>
+        <span class="eyebrow">Who we build for</span>
+        <h2>Made for churches and small businesses</h2>
+        <p>Our screens are chosen for the rooms we know best: sanctuaries, lobbies, gyms, classrooms, conference rooms and storefronts. They're run by busy staff and volunteers, not full-time AV crews.</p>
+        <p>That's why our <a href="/posters/">LED posters</a> run on <a href="/cloud/">Vistrel Cloud</a>, an app anyone on your team can use from a laptop or phone, and our <a href="/walls/">LED walls</a> run from the presentation software you already use.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="wrap center">
+      <span class="eyebrow">Our promise</span>
+      <h2 style="color:#fff">What you can count on</h2>
+      <ul class="check promise">
+        {promise.map((p) => <li>{p}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <CTA />
+</Base>
+
+<style>
+  .num { font-family: var(--head); font-weight: 700; font-size: .9rem; color: var(--cyan-ink); margin-bottom: 10px; }
+  .photo img { max-width: 100%; height: auto; }
+  .pic { padding: 0; overflow: hidden; }
+  .pic img { display: block; width: 100%; }
+  .promise { display: inline-block; text-align: left; margin-top: 24px; font-size: 1.1rem; color: #e3e7f0; }
+</style>
