@@ -114,6 +114,7 @@ const tourShared: [string, string][] = [
           <div class="line-img"><img src="/images/we_pair_white.webp" alt="Vistrel Wall Essential panels" loading="lazy" /></div>
           <h3>Vistrel Wall Essential</h3>
           <div class="pitch">P1.9 · P2.6 · P3.9</div>
+          <p class="pitch-note">Most churches choose P1.9 or P2.6.</p>
           <p>Our everyday workhorse for sanctuaries, gyms, classrooms and conference rooms. Front service, seamless 45° corners and a high-brightness option for sunny rooms and window displays.</p>
           <ul class="check">
             <li>500 × 500 and 500 × 1000 mm panels</li>
@@ -144,6 +145,7 @@ const tourShared: [string, string][] = [
           <div class="line-img"><img src="/images/wt_exploded.webp" alt="Vistrel Wall Tour panel" loading="lazy" /></div>
           <h3>Vistrel Wall Tour</h3>
           <div class="pitch">P1.9 · P2.6</div>
+          <p class="pitch-note">Larger pitches available on request.</p>
           <p>For churches that take down and rebuild their wall often, and for rental and event teams. Rugged 500 × 500 panels that travel in road cases, curve, and add creative shapes.</p>
           <ul class="check">
             <li>Quick-connect 500 × 500 mm panels</li>
@@ -309,7 +311,7 @@ const tourShared: [string, string][] = [
           </tbody>
         </table>
       </div>
-      <p class="note">Specifications are for reference only and may change without notice. Power figures ±15%.</p>
+      <p class="note">P1.9 and P2.6 are the most popular choices. Specifications are for reference only and may change without notice. Power figures ±15%.</p>
       <a href={downloads.wallEssentialSheet.href} class="btn btn-ghost" style="margin-top:12px" download>Download the Wall Essential spec sheet (PDF, {downloads.wallEssentialSheet.size})</a>
     </div>
   </section>
@@ -344,6 +346,7 @@ const tourShared: [string, string][] = [
         </table>
       </div>
       <p class="note">Specifications are for reference only and may change without notice. Values vary by LED option. Power figures ±15%.</p>
+      <p class="note">Building a bigger wall for a large room or a rental run? Larger pixel pitches are available on request. <a href="/contact/?topic=walls">Ask us</a>.</p>
     </div>
   </section>
 
@@ -355,7 +358,8 @@ const tourShared: [string, string][] = [
   .hero-wall img { max-height: 520px; width: auto; }
   .line { display: flex; flex-direction: column; position: relative; padding: 34px; }
   .line h3 { font-size: 1.5rem; }
-  .line .pitch { font-family: var(--head); font-weight: 600; color: var(--cyan-ink); margin-bottom: 14px; }
+  .line .pitch { font-family: var(--head); font-weight: 600; color: var(--cyan-ink); margin-bottom: 4px; }
+  .line .pitch-note { font-size: .88rem; color: var(--muted); margin: 0 0 12px; }
   .line .codes { font-size: .82rem; color: var(--muted); letter-spacing: .04em; margin: 4px 0 18px; }
   .line .more { margin-top: auto; font-family: var(--head); font-weight: 600; text-decoration: none; }
   .line-img { height: 220px; border-radius: 12px; background: #fff; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; margin: 30px 0 22px; padding: 16px; }
