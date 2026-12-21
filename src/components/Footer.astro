@@ -1,0 +1,56 @@
+---
+import { APP_URL, downloads } from '../site';
+const year = new Date().getFullYear();
+---
+<footer class="dark site-footer">
+  <div class="spectrum-bar"></div>
+  <div class="wrap cols">
+    <div class="about">
+      <img src="/brand/Vistrel_Visual_Full_Color_Dark.svg" alt="Vistrel Visual" width="200" height="48" />
+      <p>Bringing vision to light. LED posters, LED walls and the Vistrel Cloud app to run them.</p>
+    </div>
+    <div>
+      <h4>Products</h4>
+      <ul>
+        <li><a href="/posters/">LED posters</a></li>
+        <li><a href="/walls/">LED walls</a></li>
+        <li><a href="/cloud/">Vistrel Cloud</a></li>
+        <li><a href="/lighting/">Lighting (coming soon)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <ul>
+        <li><a href="/installation/">Installation</a></li>
+        <li><a href="/contact/">Get a quote</a></li>
+        <li><a href={APP_URL}>Log in to Vistrel Cloud</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Downloads</h4>
+      <ul>
+        <li><a href={downloads.posterSheet.href} download>Poster spec sheet (PDF)</a></li>
+        <li><a href={downloads.cloudBrochure.href} download>Vistrel Cloud brochure (PDF)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <span>© {year} Vistrel Visual. A Worship Tech Resources company.</span>
+    <span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span>
+  </div>
+</footer>
+
+<style>
+  .site-footer { font-size: .95rem; }
+  .cols { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.2fr; gap: 40px; padding-top: 64px; padding-bottom: 48px; }
+  .about img { height: 42px; width: auto; margin-bottom: 18px; }
+  .about p { max-width: 320px; }
+  h4 { font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; color: #fff; margin-bottom: 16px; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { margin-bottom: 10px; }
+  .site-footer a { color: #c9cedb !important; text-decoration: none; }
+  .site-footer a:hover { color: #fff !important; }
+  .legal { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; border-top: 1px solid #1f2a40; padding-top: 22px; padding-bottom: 28px; font-size: .85rem; color: #8a92a6; }
+  @media (max-width: 860px) { .cols { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .cols { grid-template-columns: 1fr; } }
+</style>

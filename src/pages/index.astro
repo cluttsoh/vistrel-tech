@@ -1,0 +1,145 @@
+---
+import Base from '../layouts/Base.astro';
+import CTA from '../components/CTA.astro';
+import { APP_URL } from '../site';
+---
+<Base title="Vistrel Visual" description="Vistrel Visual makes LED posters and LED walls for churches, schools and businesses, plus Vistrel Cloud, the simple app for running every poster from a laptop or phone.">
+  <section class="dark hero">
+    <div class="glow" style="background:#3b6bff;left:-200px;top:-180px"></div>
+    <div class="glow" style="background:#ff3ec9;right:-260px;bottom:-320px;opacity:.18"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Professional visual technology</span>
+        <h1>Bringing vision<br />to light</h1>
+        <p class="lead">LED posters and LED walls built for churches, schools and businesses. Bright on camera, simple to run, and backed by people who set them up with you.</p>
+        <div class="btn-row">
+          <a href="/posters/" class="btn btn-primary">See the posters</a>
+          <a href="/contact/" class="btn btn-ghost">Get a quote</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="/images/gp_front_cut.webp" alt="Vistrel Poster Essential, a slim 80-inch LED poster on a wheeled base" width="623" height="1751" fetchpriority="high" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:48px">
+        <span class="eyebrow">What we make</span>
+        <h2>Screens for every space</h2>
+      </div>
+      <div class="grid g3">
+        <a class="product" href="/posters/">
+          <div class="pimg light"><img src="/images/gp_square.webp" alt="Two Vistrel LED posters side by side" loading="lazy" /></div>
+          <div class="pbody">
+            <h3>LED posters</h3>
+            <p>Free-standing 80-inch digital posters on wheels for lobbies, kids check-in and events. Run them all from Vistrel Cloud.</p>
+            <span class="more">Explore posters →</span>
+          </div>
+        </a>
+        <a class="product" href="/walls/">
+          <div class="pimg"><img src="/images/ra_cabinet.webp" alt="Vistrel LED wall panel, back and front" loading="lazy" /></div>
+          <div class="pbody">
+            <h3>LED walls</h3>
+            <p>Modular indoor LED wall panels for stages, sanctuaries and event spaces. Flat or curved, fixed or flown.</p>
+            <span class="more">Explore walls →</span>
+          </div>
+        </a>
+        <a class="product" href="/cloud/">
+          <div class="pimg app"><img src="/images/home.webp" alt="Vistrel Cloud home screen showing every poster in a church" loading="lazy" /></div>
+          <div class="pbody">
+            <h3>Vistrel Cloud</h3>
+            <p>The app that runs your Vistrel posters. Change what's showing, plan weeks ahead and handle emergencies from any browser.</p>
+            <span class="more">Meet Vistrel Cloud →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="wrap split">
+      <div>
+        <img src="/brand/Vistrel_Cloud_Full_Color_Dark.svg" alt="Vistrel Cloud" style="height:48px;width:auto;margin-bottom:28px" />
+        <h2>Every poster, one simple app</h2>
+        <p class="lead">Vistrel Cloud comes with every Vistrel poster. It's made for the staff member or volunteer who has five minutes before service, and it runs in any web browser with nothing to install.</p>
+        <ul class="check">
+          <li>Swap a graphic or playlist on any poster in seconds</li>
+          <li>Schedule weeks of content by day and time</li>
+          <li>Take over every screen with an emergency message</li>
+          <li>Volunteers suggest, leaders approve</li>
+        </ul>
+        <div class="btn-row">
+          <a href="/cloud/" class="btn btn-primary">How it works</a>
+          <a href={APP_URL} class="btn btn-ghost">Log in</a>
+        </div>
+      </div>
+      <div class="devices">
+        <img class="laptop" src="/images/home_dark.webp" alt="Vistrel Cloud home screen in dark mode" loading="lazy" />
+        <img class="phone" src="/images/phone_home.webp" alt="Vistrel Cloud on a phone" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:48px">
+        <span class="eyebrow">Why Vistrel</span>
+        <h2>Built for the people who run Sunday</h2>
+      </div>
+      <div class="grid g4">
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></div>
+          <h3>Bright and camera-ready</h3>
+          <p>High refresh rates keep screens flicker-free on livestreams and phone cameras.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z"/></svg></div>
+          <h3>Simple to run</h3>
+          <p>Posters update from a laptop or phone. Walls run from the presentation software you already use.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><path d="M14 7a4 4 0 0 1 5-4l-3 3 2 2 3-3a4 4 0 0 1-5 5L8 18a2 2 0 0 1-3-3z"/></svg></div>
+          <h3>Set up with you</h3>
+          <p>We help plan the right screen for the room, then install it and show your team how it works.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div>
+          <h3>Made to last</h3>
+          <p>Serviceable modules, sturdy bases and real people to call when you need help.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CTA />
+</Base>
+
+<style>
+  .hero { position: relative; overflow: hidden; padding: 80px 0 0; }
+  .hero::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--spectrum); }
+  .hero-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; align-items: center; position: relative; }
+  .hero-grid > div:first-child { padding-bottom: 80px; }
+  .hero-art { display: flex; justify-content: center; align-self: end; }
+  .hero-art img { height: 560px; width: auto; filter: drop-shadow(0 30px 60px rgba(59, 107, 255, .35)); }
+  @media (max-width: 860px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-grid > div:first-child { padding-bottom: 0; }
+    .hero-art img { height: 380px; }
+  }
+
+  .product { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: inherit; transition: transform .2s, box-shadow .2s; }
+  .product:hover { transform: translateY(-3px); box-shadow: 0 18px 40px rgba(10, 15, 26, .1); }
+  .pimg { height: 240px; background: #101624; display: flex; align-items: center; justify-content: center; padding: 18px; }
+  .pimg.light { background: #fff; border-bottom: 1px solid var(--line); }
+  .pimg.app { padding: 22px 22px 0; align-items: flex-end; background: linear-gradient(160deg, #1a2440, #0a0f1a); }
+  .pimg img { max-height: 100%; object-fit: contain; }
+  .pimg.app img { border-radius: 8px 8px 0 0; }
+  .pbody { padding: 26px; display: flex; flex-direction: column; flex: 1; }
+  .more { margin-top: auto; font-family: var(--head); font-weight: 600; color: var(--cyan-ink); }
+
+  .devices { position: relative; padding-bottom: 40px; }
+  .laptop { border-radius: 12px; border: 8px solid #1a2440; box-shadow: 0 30px 60px rgba(0, 0, 0, .5); }
+  .phone { position: absolute; right: -12px; bottom: 0; width: 26%; border-radius: 22px; border: 6px solid #0a0f1a; outline: 1px solid #2b3550; box-shadow: 0 20px 40px rgba(0, 0, 0, .5); }
+</style>
