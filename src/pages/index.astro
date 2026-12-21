@@ -39,10 +39,10 @@ import { APP_URL } from '../site';
           </div>
         </a>
         <a class="product" href="/walls/">
-          <div class="pimg"><img src="/images/ra_cabinet.webp" alt="Vistrel LED wall panel, back and front" loading="lazy" /></div>
+          <div class="pimg photo-fill"><img src="/images/install/stage-test.webp" alt="A Vistrel LED wall on a church stage" loading="lazy" /></div>
           <div class="pbody">
             <h3>LED walls</h3>
-            <p>Modular indoor LED wall panels for stages, sanctuaries and event spaces. Flat or curved, fixed or flown.</p>
+            <p>Vistrel Wall Essential for everyday rooms and Vistrel Wall Pro for fine-pitch stages. Run them from the presentation software you already use.</p>
             <span class="more">Explore walls →</span>
           </div>
         </a>
@@ -135,6 +135,8 @@ import { APP_URL } from '../site';
   .pimg.light { background: #fff; border-bottom: 1px solid var(--line); }
   .pimg.app { padding: 22px 22px 0; align-items: flex-end; background: linear-gradient(160deg, #1a2440, #0a0f1a); }
   .pimg img { max-height: 100%; object-fit: contain; }
+  .pimg.photo-fill { padding: 0; }
+  .pimg.photo-fill img { width: 100%; height: 100%; max-height: none; object-fit: cover; }
   .pimg.app img { border-radius: 8px 8px 0 0; }
   .pbody { padding: 26px; display: flex; flex-direction: column; flex: 1; }
   .more { margin-top: auto; font-family: var(--head); font-weight: 600; color: var(--cyan-ink); }

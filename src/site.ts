@@ -10,5 +10,6 @@ export const nav = [
 
 export const downloads = {
   posterSheet: { href: '/downloads/Vistrel_Poster_Essential_Spec_Sheet.pdf', label: 'Vistrel Poster Essential spec sheet', size: '1.1 MB' },
+  wallProSheet: { href: '/downloads/Vistrel_Wall_Pro_Spec_Sheet.pdf', label: 'Vistrel Wall Pro spec sheet', size: '1.7 MB' },
   cloudBrochure: { href: '/downloads/Vistrel_Cloud_Brochure.pdf', label: 'Vistrel Cloud brochure', size: '7.7 MB' },
 };
