@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import CTA from '../components/CTA.astro';
+
+const steps = [
+  ['Plan', 'Tell us about the room, the viewing distance and what you want to show. We help you pick the right screen, pixel pitch and size.'],
+  ['Quote', 'You get a clear quote for the screens, mounting and installation, so there are no surprises.'],
+  ['Install', 'We deliver and set up your posters or build your wall, connect it to your network or presentation system and test it.'],
+  ['Train', 'We show your team how to run everything, from changing a poster in Vistrel Cloud to running the wall from your service computer.'],
+];
+---
+<Base title="Installation" description="Vistrel helps you plan, install and learn your new LED posters and LED walls, from site planning to training your team.">
+  <section class="dark page-hero">
+    <div class="glow" style="background:#9b4dff;right:-240px;top:-260px"></div>
+    <div class="wrap">
+      <span class="eyebrow">Installation and setup</span>
+      <h1>From first idea to first Sunday</h1>
+      <p class="lead">A great screen in the wrong spot is a wasted screen. We help you plan the right setup, install it properly and get your team confident running it.</p>
+      <div class="btn-row"><a href="/contact/?topic=installation" class="btn btn-primary">Talk to us about your space</a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="grid g4">
+        {steps.map(([t, b], i) => (
+          <div class="card step">
+            <div class="num">{String(i + 1).padStart(2, '0')}</div>
+            <h3>{t}</h3>
+            <p>{b}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap grid g2">
+      <div class="card">
+        <span class="eyebrow">LED posters</span>
+        <h3>Roll in, plug in, go</h3>
+        <ul class="check">
+          <li>Free-standing on a wheeled base, no wall mounting needed</li>
+          <li>Connects over your network, Wi-Fi or mobile data</li>
+          <li>Set up in Vistrel Cloud with your church's logo and colours</li>
+          <li>Splice up to six posters for one wide picture</li>
+        </ul>
+        <a href="/posters/">See the posters →</a>
+      </div>
+      <div class="card">
+        <span class="eyebrow">LED walls</span>
+        <h3>Built for your stage</h3>
+        <ul class="check">
+          <li>Wall size, pixel pitch and layout planned with you</li>
+          <li>Fixed, hung, flown, stacked or curved</li>
+          <li>NovaStar processor set up and mapped</li>
+          <li>Connected to ProPresenter or your presentation software</li>
+        </ul>
+        <a href="/walls/">See the walls →</a>
+      </div>
+    </div>
+  </section>
+
+  <CTA title="Let's plan your space" text="Share a few photos and measurements of the room and we'll come back with ideas and a quote." />
+</Base>
+
+<style>
+  .num { font-family: var(--head); font-weight: 800; font-size: 2.2rem; background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 10px; }
+</style>

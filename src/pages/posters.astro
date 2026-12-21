@@ -1,0 +1,172 @@
+---
+import Base from '../layouts/Base.astro';
+import CTA from '../components/CTA.astro';
+import { downloads } from '../site';
+
+const specs: [string, string, string?][] = [
+  ['Pixel pitch', '1.53 mm', '1.86 mm'],
+  ['Resolution', '416 × 1248', '344 × 1032'],
+  ['LED type', 'GOB'],
+  ['Screen size', '640 × 1920 mm (80 in)'],
+  ['Overall, unfolded', '668 × 2077 × 450 mm'],
+  ['Overall, folded', '668 × 1111.5 × 450 mm'],
+  ['Cabinet depth', '43 mm'],
+  ['Weight', '29 kg'],
+  ['Brightness', '600 nits'],
+  ['Refresh rate', '3840 Hz'],
+  ['Scan rate', '1/52', '1/43'],
+  ['Grey scale', '13 to 14 bit'],
+  ['Contrast', '4000:1'],
+  ['Max power', '520 W', '500 W'],
+  ['Connections', 'USB, USB 2.0, RJ45, SIM, power, one-key power switch'],
+  ['Playback', 'LAN, USB, Wi-Fi, app, cloud'],
+  ['Splicing', 'Up to 6 screens via HDMI (optional)'],
+];
+
+const range = [
+  { name: 'Vistrel Poster Pro', pitches: 'P1.2 · P1.5 · P1.8', codes: 'VP-P12 · VP-P15 · VP-P18', text: 'Finer pixel pitches for close viewing, in the same easy free-standing format.' },
+  { name: 'Vistrel Poster Ultra', pitches: 'P1.5 · P1.8 · P2.5', codes: 'VP-U15 · VP-U18 · VP-U25', text: 'Our top-tier poster for showpiece lobbies and high-traffic spaces.' },
+  { name: 'Vistrel Poster Tour', pitches: 'P1.8', codes: 'VP-T18', text: 'A foldable poster made to travel, for events, conferences and portable churches.' },
+  { name: 'Vistrel Poster Rugged', pitches: 'P1.8', codes: 'VP-R18', text: 'A foldable poster with a tougher COB surface for busy, hands-on spaces.' },
+];
+---
+<Base title="LED posters" description="Vistrel LED posters: slim 80-inch digital posters on wheels for lobbies, kids check-in and events, managed with Vistrel Cloud.">
+  <section class="dark page-hero">
+    <div class="glow" style="background:#00c6ff;right:-220px;top:-260px"></div>
+    <div class="wrap split">
+      <div>
+        <img src="/brand/Vistrel_Display_Full_Color_Dark.svg" alt="Vistrel Display" style="height:44px;width:auto;margin-bottom:34px" />
+        <span class="eyebrow">Digital LED poster · P1.5 · P1.8</span>
+        <h1>Vistrel Poster Essential</h1>
+        <p class="lead">A slim 80-inch LED poster on wheels. Bright, sharp and simple to move, fold and update from anywhere.</p>
+        <div class="btn-row">
+          <a href="/contact/?topic=posters" class="btn btn-primary">Get a quote</a>
+          <a href={downloads.posterSheet.href} class="btn btn-ghost" download>Download spec sheet (PDF)</a>
+        </div>
+      </div>
+      <div class="hero-poster"><img src="/images/gp_front_cut.webp" alt="Vistrel Poster Essential" width="623" height="1751" /></div>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap stats">
+      <div class="stat"><b>80"</b><span>640 × 1920 mm screen</span></div>
+      <div class="stat"><b>43 mm</b><span>Ultra-slim cabinet</span></div>
+      <div class="stat"><b>3840 Hz</b><span>Flicker-free on camera</span></div>
+      <div class="stat"><b>29 kg</b><span>Light enough to move by hand</span></div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap">
+      <div class="split" style="margin-bottom:72px">
+        <div class="photo"><img src="/images/gp_rearfront.webp" alt="Front and back of the poster" loading="lazy" /></div>
+        <div>
+          <span class="eyebrow">Features</span>
+          <h2>Made to be seen, easy to run</h2>
+          <p>Rich picture quality, a clean structure and smart control in one free-standing unit. Ideal for lobbies, welcome areas, events and anywhere you need to share news, promote and create atmosphere.</p>
+        </div>
+      </div>
+      <div class="split flip" style="margin-bottom:72px">
+        <div class="photo"><img src="/images/gp_square.webp" alt="Posters spliced side by side" loading="lazy" /></div>
+        <div>
+          <h3>Flexible setup and splicing</h3>
+          <p><b>Stand alone:</b> the rolling base lets you set up fast and move the poster whenever the room changes.</p>
+          <p><b>Splice (optional):</b> link up to six screens over HDMI for one synchronised, lag-free picture.</p>
+        </div>
+      </div>
+      <div class="split" style="margin-bottom:72px">
+        <div class="photo"><img src="/images/gp_landscape.webp" alt="Posters joined with the flip frame" loading="lazy" /></div>
+        <div>
+          <h3>Splice and fold</h3>
+          <p>An optional flip frame joins screens seamlessly. Fold it for transport, or run front and back as a two-sided display.</p>
+        </div>
+      </div>
+      <div class="split flip">
+        <div class="photo"><img src="/images/gp_backpack.webp" alt="Heavy-duty wheel base and pull-out backpack" loading="lazy" /></div>
+        <div>
+          <h3>Strong base, quick service</h3>
+          <p>An adjustable heavy-duty wheel base carries the load. A pull-out backpack allows tool-free maintenance, and modules are serviced from the back for reliable operation year after year.</p>
+          <div style="margin-top:18px">
+            <span class="chip">LAN</span><span class="chip">USB</span><span class="chip">Wi-Fi</span><span class="chip">App</span><span class="chip">Cloud</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:40px">
+        <span class="eyebrow">Where it fits</span>
+        <h2>Anywhere people gather</h2>
+        <div style="margin-top:20px">
+          <span class="chip">Lobbies and welcome areas</span><span class="chip">Kids check-in</span><span class="chip">Events and conferences</span><span class="chip">Schools</span><span class="chip">Retail and offices</span>
+        </div>
+      </div>
+      <div class="cloud-band dark">
+        <img src="/brand/Vistrel_Cloud_Full_Color_Dark.svg" alt="Vistrel Cloud" />
+        <div>
+          <h3>Managed with Vistrel Cloud</h3>
+          <p>Every Vistrel poster comes with Vistrel Cloud. Change what's showing, plan weeks ahead and send emergency messages from a laptop or phone.</p>
+        </div>
+        <a href="/cloud/" class="btn btn-primary">See Vistrel Cloud</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft" id="specs">
+    <div class="wrap">
+      <span class="eyebrow">Specifications</span>
+      <h2>Vistrel Poster Essential</h2>
+      <div class="table-scroll" style="margin-top:28px">
+        <table class="specs">
+          <thead><tr><th>Model</th><th>P1.5<small>VP-E15</small></th><th>P1.8<small>VP-E18</small></th></tr></thead>
+          <tbody>
+            {specs.map(([k, a, b]) => b ? (
+              <tr><td>{k}</td><td>{a}</td><td>{b}</td></tr>
+            ) : (
+              <tr><td>{k}</td><td colspan="2">{a}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Specifications are for reference only and may change without notice. Power figures are maximum per unit.</p>
+      <a href={downloads.posterSheet.href} class="btn btn-ghost" style="margin-top:12px" download>Download the full spec sheet (PDF, {downloads.posterSheet.size})</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <span class="eyebrow">The full range</span>
+      <h2>More Vistrel posters</h2>
+      <p class="lead">Need a finer pitch, a showpiece screen or something made to travel? Ask us about the rest of the range.</p>
+      <div class="grid g4" style="margin-top:36px">
+        {range.map((p) => (
+          <div class="card range">
+            <h3>{p.name}</h3>
+            <div class="pitch">{p.pitches}</div>
+            <p>{p.text}</p>
+            <div class="codes">{p.codes}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CTA title="Find the right poster" text="Tell us about your space and how many screens you need. We'll recommend a model and send a quote." />
+</Base>
+
+<style>
+  .hero-poster { display: flex; justify-content: center; margin-bottom: -80px; }
+  .hero-poster img { height: 520px; width: auto; filter: drop-shadow(0 30px 60px rgba(0, 198, 255, .3)); }
+  @media (max-width: 860px) { .hero-poster { margin-bottom: 0; } .hero-poster img { height: 360px; } }
+  .cloud-band { border-radius: 18px; padding: 36px 40px; display: grid; grid-template-columns: auto 1fr auto; gap: 36px; align-items: center; }
+  .cloud-band img { height: 46px; width: auto; }
+  .cloud-band p { margin: 0; }
+  @media (max-width: 860px) { .cloud-band { grid-template-columns: 1fr; gap: 20px; } }
+  .range .pitch { font-family: var(--head); font-weight: 600; color: var(--cyan-ink); margin-bottom: 12px; font-size: .95rem; }
+  .range .codes { font-size: .8rem; color: var(--muted); letter-spacing: .04em; margin-top: 14px; }
+  .range { display: flex; flex-direction: column; }
+  .range p { flex: 1; }
+</style>

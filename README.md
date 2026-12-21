@@ -1,0 +1,28 @@
+# vistrel.tech
+
+Marketing site for Vistrel Visual: LED posters, LED walls, installation, lighting (coming soon) and the Vistrel Cloud service. The **Log in** button links to the app at https://app.vistrel.cloud. This repo never touches the app.
+
+- Astro static site, output in `dist/`
+- Hosted on its own Netlify site (`netlify.toml`)
+- Quote form uses Netlify Forms (form name `quote`), no database
+
+## Run locally
+
+    npm install
+    npm run dev       # http://localhost:4321
+    npm run build     # static files in dist/
+
+## Where things live
+
+- `src/pages/` one file per page
+- `src/site.ts` app link, nav and download links
+- `src/styles/global.css` brand colours and type (Montserrat headings, Inter body)
+- `public/brand/` SVG logos straight from the Vistrel brand pack (never retype the logo)
+- `public/images/` product photos and Vistrel Cloud screenshots (same sources as the spec sheets)
+- `public/downloads/` spec sheet and brochure PDFs
+
+## Rules
+
+- Vistrel Cloud is marketed with posters only. Walls run from a NovaStar processor fed by ProPresenter or other presentation software.
+- Never name a panel supplier. Use approved Vistrel names and VP- codes.
+- No prices on the site.

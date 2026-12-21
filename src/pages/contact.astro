@@ -1,0 +1,83 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Get a quote" description="Ask Vistrel Visual for a quote or a demo of LED posters, LED walls and Vistrel Cloud.">
+  <section class="dark page-hero" style="padding-bottom:64px">
+    <div class="wrap">
+      <span class="eyebrow">Contact</span>
+      <h1>Get a quote or a demo</h1>
+      <p class="lead">Tell us a little about your space and what you need. We'll get back to you, usually within one business day.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-grid">
+      <form name="quote" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company_website" class="card form">
+        <input type="hidden" name="form-name" value="quote" />
+        <p class="hp"><label>Leave this empty <input name="company_website" tabindex="-1" autocomplete="off" /></label></p>
+        <div class="row">
+          <label>Your name<input name="name" required autocomplete="name" /></label>
+          <label>Email<input name="email" type="email" required autocomplete="email" /></label>
+        </div>
+        <div class="row">
+          <label>Phone (optional)<input name="phone" type="tel" autocomplete="tel" /></label>
+          <label>Church or organization<input name="organization" required autocomplete="organization" /></label>
+        </div>
+        <div class="row">
+          <label>City and state<input name="location" /></label>
+          <label>I'm interested in
+            <select name="topic" id="topic">
+              <option value="posters">LED posters</option>
+              <option value="walls">An LED wall</option>
+              <option value="cloud">Vistrel Cloud</option>
+              <option value="demo">A demo</option>
+              <option value="installation">Installation</option>
+              <option value="lighting">Lighting (coming soon)</option>
+              <option value="other">Something else</option>
+            </select>
+          </label>
+        </div>
+        <label>How many screens, roughly? (optional)<input name="screens" inputmode="numeric" /></label>
+        <label>Tell us about your space<textarea name="message" rows="5" placeholder="Where the screens will go, room size, timing, anything else that helps."></textarea></label>
+        <button type="submit" class="btn btn-primary">Send request</button>
+        <p class="note">We only use your details to reply to you. See our <a href="/privacy/">privacy policy</a>.</p>
+      </form>
+      <aside>
+        <div class="card">
+          <h3>What happens next</h3>
+          <ol>
+            <li>We read your request and may ask a couple of questions.</li>
+            <li>We recommend the right screens for your space.</li>
+            <li>You get a clear quote, with a demo of Vistrel Cloud if you'd like one.</li>
+          </ol>
+        </div>
+        <div class="card" style="margin-top:20px">
+          <h3>Already a customer?</h3>
+          <p>Log in to Vistrel Cloud to manage your posters.</p>
+          <a href="https://app.vistrel.cloud" class="btn btn-blue">Log in</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</Base>
+
+<script>
+  const t = new URLSearchParams(location.search).get('topic');
+  const sel = document.getElementById('topic') as HTMLSelectElement | null;
+  if (t && sel && [...sel.options].some((o) => o.value === t)) sel.value = t;
+</script>
+
+<style>
+  .contact-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px; align-items: start; }
+  @media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
+  .form { display: flex; flex-direction: column; gap: 18px; padding: 36px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 600px) { .row { grid-template-columns: 1fr; } }
+  label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: .92rem; color: var(--ink); }
+  input, select, textarea { font: inherit; font-weight: 400; padding: 12px 14px; border: 1px solid #c9cfdb; border-radius: 10px; background: #fff; color: var(--ink); }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(59, 107, 255, .2); }
+  .form .btn { align-self: flex-start; border: none; }
+  .hp { position: absolute; left: -9999px; }
+  ol { padding-left: 1.2em; margin: 0; }
+  ol li { margin-bottom: 8px; }
+</style>

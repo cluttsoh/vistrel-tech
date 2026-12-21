@@ -1,0 +1,140 @@
+---
+import Base from '../layouts/Base.astro';
+import CTA from '../components/CTA.astro';
+
+const pitch = ['P1.5', 'P1.9', 'P2.6', 'P2.9'];
+const rows: [string, ...string[]][] = [
+  ['Pixel pitch', '1.57 mm', '1.98 mm', '2.60 mm', '2.97 mm'],
+  ['LED', 'SMD1212', 'SMD1515', 'SMD1515', 'SMD2020'],
+  ['Packaging', 'HOB / GOB', 'HOB / GOB', 'SMD', 'SMD'],
+  ['Pixel density (px/m²)', '407,040', '254,016', '147,456', '112,896'],
+  ['Panel size (mm)', '500 × 500 × 40', '500 × 500 × 40', '500 × 500 × 40 or 500 × 1000 × 40', '500 × 500 × 40 or 500 × 1000 × 40'],
+  ['Panel resolution', '318 × 318', '252 × 252', '192 × 192 or 192 × 384', '168 × 168 or 168 × 336'],
+  ['Scan rate', '1/53', '1/42', '1/32', '1/28'],
+  ['Brightness', '600 to 800 nits', '600 to 800 nits', '600 to 800 nits', '600 to 800 nits'],
+];
+const shared: [string, string][] = [
+  ['Refresh rate', '3840 Hz / 7680 Hz'],
+  ['Grey scale', '14 to 16 bit'],
+  ['Colour temperature', '6500 to 9500 K'],
+  ['Panel weight', '500 × 500: 4.9 kg · 500 × 1000: 9.2 kg (±10%)'],
+  ['Panel material', 'Die-cast aluminium'],
+  ['Power, max / average', '580 W/m² / 290 W/m²'],
+  ['Viewing angle', 'H 160° / V 140°'],
+  ['Input voltage', 'AC 100 to 240 V, 50/60 Hz'],
+  ['Rating', 'IP30, indoor'],
+  ['Maintenance', 'Front and rear'],
+  ['Curve', '−7.5° / −5° / 0° / +5° (optional curved cabinets)'],
+  ['Max stack or hang', '10 m'],
+  ['Operating', '−20 to 45 °C, 10 to 60% RH'],
+  ['Control system', 'NovaStar processor'],
+];
+---
+<Base title="LED walls" description="Vistrel modular indoor LED wall panels for stages, sanctuaries, lobbies and event spaces. P1.5 to P2.9, flat or curved, driven by a NovaStar processor and your presentation software.">
+  <section class="dark page-hero">
+    <div class="glow" style="background:#9b4dff;left:-240px;top:-260px"></div>
+    <div class="wrap">
+      <img src="/brand/Vistrel_Display_Full_Color_Dark.svg" alt="Vistrel Display" style="height:44px;width:auto;margin-bottom:34px" />
+      <span class="eyebrow">Modular indoor LED wall · P1.5 to P2.9</span>
+      <h1>Vistrel LED walls</h1>
+      <p class="lead">Ultra-thin, multi-purpose LED wall panels for stages, sanctuaries, lobbies and event spaces. Flat or curved, fixed or flown.</p>
+      <div class="btn-row">
+        <a href="/contact/?topic=walls" class="btn btn-primary">Plan a wall with us</a>
+        <a href="#specs" class="btn btn-ghost">See specifications</a>
+      </div>
+      <div class="hero-wall"><img src="/images/ra_cabinet.webp" alt="LED wall panel, back and front" /></div>
+    </div>
+  </section>
+
+  <section class="section dark" style="padding-top:40px">
+    <div class="wrap">
+      <div class="split" style="margin-bottom:72px">
+        <div class="photo"><img src="/images/ra_magnetic.webp" alt="Magnetic front-service modules" loading="lazy" /></div>
+        <div>
+          <span class="eyebrow">Features</span>
+          <h2>Build the wall your space needs</h2>
+          <h3>Front maintenance</h3>
+          <p>Modules, power supplies and signal parts all service from the front. Magnetic modules come off in seconds, so the wall is back up fast.</p>
+        </div>
+      </div>
+      <div class="split flip" style="margin-bottom:72px">
+        <div class="photo"><img src="/images/ra_dual.webp" alt="Two-sided LED wall" loading="lazy" /></div>
+        <div>
+          <h3>Two-sided display</h3>
+          <p>Show the same or different content front and back. Reach people coming from both directions.</p>
+        </div>
+      </div>
+      <div class="split" style="margin-bottom:72px">
+        <div class="photo"><img src="/images/ra_curve.webp" alt="Curved LED wall" loading="lazy" /></div>
+        <div>
+          <h3>Curved splicing</h3>
+          <p>Optional curved cabinets adjust to −7.5°, −5°, 0° or +5° for wrap-around stage designs.</p>
+        </div>
+      </div>
+      <div class="split flip">
+        <div class="photo"><img src="/images/ra_profiles.webp" alt="Mounting options" loading="lazy" /></div>
+        <div>
+          <h3>Fast install, many ways</h3>
+          <p>Fixed, hung, hoisted, ceiling-mounted or stacked. Fits standard 40 × 40 mm aluminium profiles for quick event builds. Custom backplates hide cables for a clean look.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:44px">
+        <span class="eyebrow">How it connects</span>
+        <h2>Runs from the software you already use</h2>
+        <p class="lead">Send video from the computer that runs your service. A NovaStar processor maps it across every panel in the wall, so your lyrics, sermon slides and video play exactly as you built them.</p>
+      </div>
+      <div class="chain">
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg></div>
+          <h3>Your presentation computer</h3>
+          <p>ProPresenter or any presentation software sends the picture.</p>
+        </div>
+        <div class="arrow" aria-hidden="true">→</div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="1.5"/><path d="M7 12h.01M11 12h.01M15 12h2"/></svg></div>
+          <h3>NovaStar processor</h3>
+          <p>Scales and maps the picture across the panels, and sets brightness and colour.</p>
+        </div>
+        <div class="arrow" aria-hidden="true">→</div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg></div>
+          <h3>Vistrel LED wall</h3>
+          <p>One seamless picture, any size and shape your room needs.</p>
+        </div>
+      </div>
+      <p class="note center" style="margin-top:24px">Want to run digital signage instead? <a href="/posters/">Vistrel posters</a> are managed with the Vistrel Cloud app.</p>
+    </div>
+  </section>
+
+  <section class="section soft" id="specs">
+    <div class="wrap">
+      <span class="eyebrow">Specifications</span>
+      <h2>Vistrel LED wall panels</h2>
+      <div class="table-scroll" style="margin-top:28px">
+        <table class="specs">
+          <thead><tr><th>Model</th>{pitch.map((p) => <th>{p}</th>)}</tr></thead>
+          <tbody>
+            {rows.map(([k, ...v]) => <tr><td>{k}</td>{v.map((x) => <td>{x}</td>)}</tr>)}
+            {shared.map(([k, v]) => <tr><td>{k}</td><td colspan="4">{v}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Specifications are for reference only and may change without notice.</p>
+    </div>
+  </section>
+
+  <CTA title="Planning a stage or lobby wall?" text="Send us the wall size and the room, and we'll suggest a pixel pitch, a layout and a quote." />
+</Base>
+
+<style>
+  .hero-wall { margin-top: 56px; border-radius: 18px; overflow: hidden; background: #101624; display: flex; justify-content: center; padding: 28px; border: 1px solid var(--midnight-line); }
+  .hero-wall img { max-height: 520px; }
+  .chain { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 18px; align-items: center; }
+  .arrow { font-size: 2rem; color: var(--cyan); font-family: var(--head); }
+  @media (max-width: 860px) { .chain { grid-template-columns: 1fr; } .arrow { transform: rotate(90deg); justify-self: center; } }
+</style>

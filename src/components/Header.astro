@@ -1,0 +1,47 @@
+---
+import { nav, APP_URL } from '../site';
+const path = Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="/" class="brand" aria-label="Vistrel Visual home">
+      <img src="/brand/Vistrel_Visual_Full_Color_Dark.svg" alt="Vistrel Visual" width="180" height="43" />
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu" />
+    <label for="nav-toggle" class="burger" aria-hidden="true"><span></span><span></span><span></span></label>
+    <nav aria-label="Main">
+      <ul>
+        {nav.map((item) => (
+          <li><a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined}>{item.label}</a></li>
+        ))}
+      </ul>
+      <div class="actions">
+        <a href="/contact/" class="btn btn-ghost on-dark sm">Get a quote</a>
+        <a href={APP_URL} class="btn btn-primary sm">Log in</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header { position: sticky; top: 0; z-index: 50; background: rgba(10, 15, 26, .94); backdrop-filter: blur(12px); border-bottom: 1px solid #1f2a40; }
+  .bar { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 24px; }
+  .brand img { height: 38px; width: auto; }
+  nav { display: flex; align-items: center; gap: 28px; }
+  ul { list-style: none; display: flex; gap: 26px; margin: 0; padding: 0; }
+  nav ul a { color: #c9cedb; text-decoration: none; font-family: var(--head); font-weight: 600; font-size: .92rem; padding: 6px 0; border-bottom: 2px solid transparent; }
+  nav ul a:hover, nav ul a[aria-current='page'] { color: #fff; border-bottom-color: var(--cyan); }
+  .actions { display: flex; gap: 10px; }
+  .sm { padding: 9px 18px; font-size: .88rem; }
+  .nav-toggle, .burger { display: none; }
+
+  @media (max-width: 1020px) {
+    .burger { display: flex; flex-direction: column; gap: 5px; cursor: pointer; padding: 10px; }
+    .burger span { width: 24px; height: 2px; background: #fff; border-radius: 2px; }
+    nav { display: none; position: absolute; top: 72px; left: 0; right: 0; background: var(--midnight); flex-direction: column; align-items: stretch; padding: 16px 24px 28px; border-bottom: 1px solid #1f2a40; gap: 18px; }
+    ul { flex-direction: column; gap: 4px; }
+    nav ul a { display: block; padding: 12px 0; font-size: 1.05rem; }
+    .nav-toggle:checked ~ nav { display: flex; }
+    .actions .btn { flex: 1; justify-content: center; }
+  }
+</style>
