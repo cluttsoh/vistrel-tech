@@ -83,6 +83,7 @@ const proShared: [string, string][] = [
       <div class="grid g2">
         <div class="card line">
           <span class="badge">Most popular</span>
+          <div class="line-img"><img src="/images/we_cabinet.webp" alt="Vistrel Wall Essential panel, back and front" width="373" height="256" loading="lazy" /></div>
           <h3>Vistrel Wall Essential</h3>
           <div class="pitch">P1.9 · P2.6 · P3.9</div>
           <p>Our everyday workhorse for sanctuaries, gyms, classrooms and conference rooms. Front service, seamless 45° corners and a high-brightness option for sunny rooms and window displays.</p>
@@ -97,6 +98,7 @@ const proShared: [string, string][] = [
         </div>
         <div class="card line">
           <span class="badge pro">Fine pitch</span>
+          <div class="line-img"><img src="/images/ra_cabinet.webp" alt="Vistrel Wall Pro panel, back and front" loading="lazy" /></div>
           <h3>Vistrel Wall Pro</h3>
           <div class="pitch">P1.5 · P1.9 · P2.6 · P2.9</div>
           <p>The step up for stages and camera-heavy rooms. Ultra-thin 40 mm panels, fine pitches down to 1.5 mm, curves, two-sided builds and 7680 Hz refresh options.</p>
@@ -115,8 +117,14 @@ const proShared: [string, string][] = [
 
   <section class="section soft">
     <div class="wrap">
-      <span class="eyebrow">Vistrel Wall Essential</span>
-      <h2>Bright, simple and built for every day</h2>
+      <div class="split ess-head">
+        <div>
+          <span class="eyebrow">Vistrel Wall Essential</span>
+          <h2>Bright, simple and built for every day</h2>
+          <p>Two panel sizes, 500 × 500 and 500 × 1000 mm, mix and match to build almost any wall shape, with modules that swap from the front.</p>
+        </div>
+        <div class="ess-img"><img src="/images/we_tall.webp" alt="Vistrel Wall Essential 500 × 1000 and 500 × 500 panels" width="256" height="314" loading="lazy" /></div>
+      </div>
       <div class="grid g3" style="margin-top:32px">
         <div class="card">
           <div class="icon-dot"><svg viewBox="0 0 24 24"><path d="M4 20V8l8-4v16M12 4l8 4v12"/></svg></div>
@@ -262,6 +270,10 @@ const proShared: [string, string][] = [
   .line .pitch { font-family: var(--head); font-weight: 600; color: var(--cyan-ink); margin-bottom: 14px; }
   .line .codes { font-size: .82rem; color: var(--muted); letter-spacing: .04em; margin: 4px 0 18px; }
   .line .more { margin-top: auto; font-family: var(--head); font-weight: 600; text-decoration: none; }
+  .line-img { height: 220px; border-radius: 12px; background: #eef1f6; display: flex; align-items: center; justify-content: center; margin: 30px 0 22px; padding: 16px; }
+  .line-img img { max-height: 100%; width: auto; object-fit: contain; }
+  .ess-img { display: flex; justify-content: center; }
+  .ess-img img { max-height: 320px; width: auto; }
   .badge { position: absolute; top: 26px; right: 26px; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; background: var(--cyan); color: var(--midnight); }
   .badge.pro { background: var(--violet); color: #fff; }
   .chain { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 18px; align-items: center; }
