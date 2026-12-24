@@ -1,8 +1,24 @@
 export const APP_URL = 'https://app.vistrel.cloud';
 
-export const nav = [
-  { href: '/posters/', label: 'Posters' },
-  { href: '/walls/', label: 'Walls' },
+type NavItem = { href: string; label: string; note?: string; children?: NavItem[] };
+export const nav: NavItem[] = [
+  {
+    href: '/posters/', label: 'Posters',
+    children: [
+      { href: '/posters/max/', label: 'Vistrel Poster Max', note: '91" tri-fold, two-sided' },
+      { href: '/posters/essential/', label: 'Vistrel Poster Essential', note: '80" slim poster' },
+      { href: '/posters/#compare', label: 'Compare posters' },
+    ],
+  },
+  {
+    href: '/walls/', label: 'Walls',
+    children: [
+      { href: '/walls/essential/', label: 'Vistrel Wall Essential', note: 'Most popular' },
+      { href: '/walls/pro/', label: 'Vistrel Wall Pro', note: 'Fine pitch' },
+      { href: '/walls/tour/', label: 'Vistrel Wall Tour', note: 'Portable' },
+      { href: '/walls/#compare-table', label: 'Compare walls' },
+    ],
+  },
   { href: '/cloud/', label: 'Vistrel Cloud' },
   { href: '/installation/', label: 'Installation' },
   { href: '/lighting/', label: 'Lighting' },
