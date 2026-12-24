@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import CTA from '../components/CTA.astro';
+import PageHead from '../components/PageHead.astro';
+---
+<Base title="About Vistrel Visual" description="Vistrel Visual finds, tests and supports LED screens for churches and small businesses, so you don't have to take a chance on buying from an overseas factory yourself." crumbs={[{ href: '/about/', label: 'About' }]}>
+  <PageHead title="We do the hard part so you don’t have to" lead="Vistrel Visual brings professional LED screens to churches and small businesses. We find good panels, test them ourselves and stand behind the ones we sell." />
+
+  <img class="full photo" src="/images/install/wall-gym.webp" alt="A Vistrel LED wall in a church gym" width="1600" height="1000" fetchpriority="high" />
+
+  <section class="w sec">
+    <div class="two top">
+      <h2>Buying LED direct is a gamble</h2>
+      <div>
+        <p class="lead">Almost every LED panel in the world comes from an overseas factory. You can buy from one directly, and the price online can look good. But if the panel doesn’t match the spec sheet, or a part fails a year later, you’re on your own. Freight, customs and power problems tend to show up after you’ve paid.</p>
+        <p class="lead">Most churches don’t have an engineer on staff or the contacts to tell a good factory from a bad one. That’s the part we take care of.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper w sec">
+    <div class="aside">
+      <h2>What we do before you ever see a screen</h2>
+      <div class="rows">
+        <div><h3>We choose the factory</h3><p>We only work with established manufacturers that have a track record and real quality checks. We compare their panels side by side before one gets the Vistrel name.</p></div>
+        <div><h3>We test every line ourselves</h3><p>We look at brightness and color, flicker on camera, heat, long run times and how easy it is to service. If it doesn’t pass, we don’t sell it.</p></div>
+        <div><h3>We check that it’s certified</h3><p>Our panels carry recognized safety and electrical certifications, such as CE, FCC and ETL, because they’re going into a public building full of people.</p></div>
+        <div><h3>We hold it to one standard</h3><p>Every product has a Vistrel name and spec sheet. If we ever change where a panel is made, the quality we expect stays the same.</p></div>
+        <div><h3>We handle shipping and import</h3><p>Freight, customs and delivery to your door are in the quote. The price you approve is the price you pay.</p></div>
+        <div><h3>We keep parts here</h3><p>We have spare modules and parts on hand. When you need help you call us, not a factory on the other side of the world.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="w sec">
+    <div class="two top">
+      <h2>Made for the rooms we know</h2>
+      <div>
+        <p class="lead">Sanctuaries, lobbies, gyms, classrooms, conference rooms and storefronts. They’re usually run by busy staff and volunteers, not a full-time AV crew, so we look for screens that are easy to live with.</p>
+        <p class="lead">Our <a href="/posters/">LED posters</a> come with <a href="/cloud/">Vistrel Cloud</a>, an app anyone on your team can use. Our <a href="/walls/">LED walls</a> work with the technology you already own.</p>
+      </div>
+    </div>
+  </section>
+
+  <CTA />
+</Base>
+
+<style>
+  .photo { max-height: 760px; object-fit: cover; object-position: 50% 30%; }
+</style>

@@ -2,81 +2,57 @@
 import Base from '../../layouts/Base.astro';
 import CTA from '../../components/CTA.astro';
 import ModelHero from '../../components/ModelHero.astro';
+import Specs from '../../components/Specs.astro';
 import { downloads } from '../../site';
-import '../../styles/products.css';
 import { proHead, proRows, proShared } from '../../data/walls';
 ---
-<Base title="Vistrel Wall Pro" description="Vistrel Wall Pro: fine-pitch indoor LED wall panels down to 1.5 mm, ultra-thin 40 mm die-cast cabinets, curves and two-sided builds, run from a NovaStar processor.">
+<Base title="Vistrel Wall Pro: Fine-Pitch LED Wall, P1.5 to P2.9" description="Vistrel Wall Pro: fine-pitch indoor LED wall panels down to 1.5 mm, only 40 mm deep, with curves, two-sided builds and 7680 Hz refresh options for stages and cameras." crumbs={[{ href: '/walls/', label: 'LED walls' }, { href: '/walls/pro/', label: 'Vistrel Wall Pro' }]}>
   <ModelHero
     crumb={{ href: '/walls/', label: 'LED walls' }}
-    eyebrow="Fine pitch · P1.5 · P1.9 · P2.6 · P2.9"
     title="Vistrel Wall Pro"
-    lead="The step up for stages and camera-heavy rooms. Ultra-thin 40 mm panels, fine pitches down to 1.5 mm, curves, two-sided builds and 7680 Hz refresh options."
-    img="/images/ra_cabinet.webp" imgAlt="Vistrel Wall Pro panel, back and front"
-    topic="walls" sheet={downloads.wallProSheet} glow="#9b4dff"
+    lead="Finer detail for stages, close seating and rooms where the cameras are always on. The panels are only 40 mm deep, about an inch and a half, and they can curve or show a picture on both sides."
+    img="/images/ra_cabinet.webp" imgAlt="Vistrel Wall Pro panel, back and front" imgW={1600} imgH={1182}
+    topic="walls" sheet={downloads.wallProSheet}
   />
 
-  <section class="section">
-    <div class="wrap">
-      <span class="eyebrow">Vistrel Wall Pro</span>
-      <h2 style="margin-bottom:48px">Build the wall your stage needs</h2>
-      <div class="split" style="margin-bottom:72px">
-        <div class="photo"><img src="/images/ra_magnetic.webp" alt="Magnetic front-service modules" loading="lazy" /></div>
-        <div>
-          <h3>Front maintenance</h3>
-          <p>Modules, power supplies and signal parts all service from the front. Magnetic modules come off in seconds, so the wall is back up fast.</p>
-        </div>
+  <section class="w">
+    <div class="facts">
+      <div><b>P1.5</b>finest pixel pitch</div>
+      <div><b>1.6 in</b>deep (40 mm)</div>
+      <div><b>7680 Hz</b>refresh rate option</div>
+      <div><b>10.8 lb</b>for a 500 × 500 mm panel</div>
+    </div>
+  </section>
+
+  <section class="w sec">
+    <h2>What Pro can do</h2>
+    <div class="list">
+      <div class="pic">
+        <img src="/images/ra_magnetic.webp" alt="Magnetic modules coming off the front of a Wall Pro panel" width="1600" height="674" loading="lazy" />
+        <div><h3>Modules pull off in seconds</h3><p>Magnets hold them on, and they come off from the front. You can reach the power supplies and signal parts from the front, too.</p></div>
       </div>
-      <div class="split flip" style="margin-bottom:72px">
-        <div class="photo"><img src="/images/ra_dual.webp" alt="Two-sided LED wall" loading="lazy" /></div>
-        <div>
-          <h3>Two-sided display</h3>
-          <p>Show the same or different content front and back. Reach people coming from both directions.</p>
-        </div>
+      <div class="pic">
+        <img src="/images/ra_dual.webp" alt="A two-sided LED wall" width="1600" height="609" loading="lazy" />
+        <div><h3>Put a picture on both sides</h3><p>Build it back to back and people can see it from either direction, with the same content or something different on each side.</p></div>
       </div>
-      <div class="split" style="margin-bottom:72px">
-        <div class="photo"><img src="/images/ra_curve.webp" alt="Curved LED wall" loading="lazy" /></div>
-        <div>
-          <h3>Curved splicing</h3>
-          <p>Optional curved cabinets adjust to −7.5°, −5°, 0° or +5° for wrap-around stage designs.</p>
-        </div>
+      <div class="pic">
+        <img src="/images/ra_curve.webp" alt="A curved LED wall" width="1600" height="323" loading="lazy" />
+        <div><h3>Curve it around the stage</h3><p>Optional curved panels set to −7.5°, −5°, 0° or +5°, so the wall can wrap around your team.</p></div>
       </div>
-      <div class="split flip">
-        <div class="photo"><img src="/images/ra_profiles.webp" alt="Mounting options" loading="lazy" /></div>
-        <div>
-          <h3>Fast install, many ways</h3>
-          <p>Fixed, hung, hoisted, ceiling-mounted or stacked. Fits standard 40 × 40 mm aluminium profiles for quick event builds. Custom backplates hide cables for a clean look.</p>
-          <a href={downloads.wallProSheet.href} class="btn btn-ghost" style="margin-top:12px" download>Download the Wall Pro spec sheet (PDF, {downloads.wallProSheet.size})</a>
-        </div>
+      <div class="pic">
+        <img src="/images/ra_profiles.webp" alt="Ways to mount Wall Pro" width="1600" height="398" loading="lazy" />
+        <div><h3>Mount it the way the room allows</h3><p>Fix it to a wall, hang it, hoist it, mount it to the ceiling or stack it. It also fits standard 40 × 40 mm aluminum framing for events, and custom backplates hide the cables.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="section soft" id="specs">
-    <div class="wrap">
-      <span class="eyebrow">Specifications</span>
-      <h2>Vistrel Wall Pro</h2>
-      <div class="table-scroll" style="margin-top:28px">
-        <table class="specs">
-          <thead><tr><th>Model</th>{proHead.map(([p, c]) => <th>{p}<small>{c}</small></th>)}</tr></thead>
-          <tbody>
-            {proRows.map(([k, ...v]) => <tr><td>{k}</td>{v.map((x) => <td>{x}</td>)}</tr>)}
-            {proShared.map(([k, v]) => <tr><td>{k}</td><td colspan="4">{v}</td></tr>)}
-          </tbody>
-        </table>
-      </div>
-      <p class="note">Specifications are for reference only and may change without notice.</p>
-    </div>
-  </section>
+  <Specs heads={proHead} rows={[...proRows, ...proShared]} wide>
+    <p style="margin-top:28px">Not sure you need this much detail? <a href="/walls/#compare">Compare all three walls</a>.</p>
+  </Specs>
 
-  <section class="section">
-    <div class="wrap center">
-      <span class="eyebrow">How it connects</span>
-      <h2>Runs from the software you already use</h2>
-      <p class="lead" style="margin:0 auto 20px">Your presentation computer sends the picture, and a NovaStar processor maps it across every panel, so lyrics, slides and video play exactly as you built them.</p>
-      <div class="btn-row" style="justify-content:center"><a href="/walls/#connects" class="btn btn-ghost">How it works</a><a href="/walls/#compare-table" class="btn btn-ghost">Compare the walls</a></div>
-    </div>
-  </section>
-
-  <CTA title="Planning a stage or lobby wall?" text="Send us the wall size and the room, and we'll suggest a line, a pixel pitch, a layout and a quote." />
+  <CTA title="Planning a stage?" text="Send us photos, rough measurements and what your cameras see. We’ll suggest a layout and a pixel pitch, and send you a quote." topic="walls" />
 </Base>
+
+<style>
+  .list { margin-top: 56px; }
+</style>

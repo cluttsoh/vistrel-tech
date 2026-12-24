@@ -2,71 +2,56 @@
 import Base from '../../layouts/Base.astro';
 import CTA from '../../components/CTA.astro';
 import ModelHero from '../../components/ModelHero.astro';
-import { downloads } from '../../site';
-import '../../styles/products.css';
+import Specs from '../../components/Specs.astro';
 import { tourHead, tourRows, tourShared } from '../../data/walls';
 ---
-<Base title="Vistrel Wall Tour" description="Vistrel Wall Tour: rugged 500 × 500 LED wall panels for portable churches, rooms that change every week and the rental market, with road cases, curves and creative shapes.">
+<Base title="Vistrel Wall Tour: Portable LED Wall for Churches" description="Vistrel Wall Tour: a portable LED wall for churches that set up and tear down, rooms that change every week and rental teams, with road cases, curves and shaped panels." crumbs={[{ href: '/walls/', label: 'LED walls' }, { href: '/walls/tour/', label: 'Vistrel Wall Tour' }]}>
   <ModelHero
     crumb={{ href: '/walls/', label: 'LED walls' }}
-    eyebrow="Portable · P1.9 · P2.6 · larger pitches on request"
     title="Vistrel Wall Tour"
-    lead="Built for portable churches, rooms that change every week, conferences and the rental market. Panels lock together fast, pack into road cases and build flat, curved or creative walls."
-    img="/images/wt_exploded.webp" imgAlt="Vistrel Wall Tour panel"
-    topic="walls" glow="#ff3ec9"
+    lead="A wall you can take down on Sunday afternoon. It’s made for portable churches, rooms that change every week, conferences and rental companies."
+    img="/images/wt_exploded.webp" imgAlt="Vistrel Wall Tour panel with its power box and modules apart" imgW={1013} imgH={764} paper
+    topic="walls"
   />
 
-  <section class="section">
-    <div class="wrap">
-      <span class="eyebrow">Built to travel</span>
-      <h2>A wall that goes where you go</h2>
-      <div class="tour-hero"><img src="/images/wt_curves.webp" alt="Vistrel Wall Tour panels built into curved shapes" loading="lazy" width="1613" height="578" /></div>
-      <div class="grid g3" style="margin-top:28px">
-        <div class="card">
-          <div class="tour-img"><img src="/images/wt_exploded.webp" alt="Tour panel with removable power box" loading="lazy" /></div>
-          <h3>Quick to build, quick to service</h3>
-          <p>Pin connections lock panels together fast. The power box and modules come apart for easy service on the road.</p>
-        </div>
-        <div class="card">
-          <div class="tour-img"><img src="/images/wt_shape.webp" alt="Triangle add-on panel joined to a Tour panel" loading="lazy" /></div>
-          <h3>Creative shapes</h3>
-          <p>Triangle, quarter-round, half-width and curved add-on panels build letters, crosses, arches and stage features.</p>
-        </div>
-        <div class="card">
-          <div class="tour-img"><img src="/images/wt_cabinet.webp" alt="Back of a Tour panel" loading="lazy" /></div>
-          <h3>Tough and camera-ready</h3>
-          <p>A strong, light cabinet, HOB-protected LEDs on P1.9, 3840 Hz or higher refresh with 7680 Hz options, and contrast up to 10,000:1.</p>
-        </div>
-      </div>
+  <section class="w">
+    <div class="facts top">
+      <div><b>P1.9</b>or P2.6, larger on request</div>
+      <div><b>20 in</b>square panels (500 × 500 mm)</div>
+      <div><b>1500 nits</b>at its brightest</div>
+      <div><b>14.6 lb</b>or less for each panel</div>
     </div>
   </section>
 
-  <section class="section soft" id="specs">
-    <div class="wrap">
-      <span class="eyebrow">Specifications</span>
-      <h2>Vistrel Wall Tour</h2>
-      <div class="table-scroll" style="margin-top:28px">
-        <table class="specs">
-          <thead><tr><th>Model</th>{tourHead.map(([p, c]) => <th>{p}<small>{c}</small></th>)}</tr></thead>
-          <tbody>
-            {tourRows.map(([k, ...v]) => <tr><td>{k}</td>{v.map((x) => <td>{x}</td>)}</tr>)}
-            {tourShared.map(([k, v]) => <tr><td>{k}</td><td colspan="2">{v}</td></tr>)}
-          </tbody>
-        </table>
-      </div>
-      <p class="note">Specifications are for reference only and may change without notice. Values vary by LED option. Power figures ±15%.</p>
-      <p class="note">Building a bigger wall for a large room or a rental run? Larger pixel pitches are available on request. <a href="/contact/?topic=walls">Ask us</a>.</p>
+  <section class="w sec">
+    <div class="two">
+      <h2>Flat, curved or something more creative</h2>
+      <p class="lead">Along with the standard panel there are curved, triangle, quarter-round and half-width panels. You can use them to build arches, letters, a cross or a stage feature.</p>
+    </div>
+  </section>
+  <section class="paper wide"><img class="onpaper" src="/images/wt_curves.webp" alt="Vistrel Wall Tour panels built into curved shapes" width="1613" height="578" loading="lazy" /></section>
+
+  <section class="paper w photos">
+    <div class="pic">
+      <img class="onpaper" src="/images/wt_cabinet.webp" alt="Back of a Wall Tour panel" width="641" height="558" loading="lazy" />
+      <div><h3>Quick to put together</h3><p>Pin connections lock the panels to each other, and everything packs into road cases. If something fails on the road, the power box and modules come off without a fight.</p></div>
+    </div>
+    <div class="pic">
+      <img class="onpaper" src="/images/wt_shape.webp" alt="Triangle panel joined to a standard Wall Tour panel" width="661" height="558" loading="lazy" />
+      <div><h3>Built for being handled</h3><p>The panel is strong and light. On P1.9 the lights can have a protective coating, called HOB, that helps when a lot of hands are setting up. It refreshes at 3840 Hz or higher, with 7680 Hz options, so it’s ready for cameras.</p></div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap center">
-      <span class="eyebrow">How it connects</span>
-      <h2>Runs from the software you already use</h2>
-      <p class="lead" style="margin:0 auto 20px">Your presentation computer sends the picture, and a NovaStar processor maps it across every panel, so lyrics, slides and video play exactly as you built them.</p>
-      <div class="btn-row" style="justify-content:center"><a href="/walls/#connects" class="btn btn-ghost">How it works</a><a href="/walls/#compare-table" class="btn btn-ghost">Compare the walls</a></div>
-    </div>
-  </section>
+  <Specs heads={tourHead} rows={[...tourRows, ...tourShared]} note="Values depend on the LED option. Power figures are ±15%.">
+    <p style="margin-top:28px">Building something bigger for a large room or a rental? <a href="/contact/?topic=walls">Ask us about larger pixel pitches</a>, or <a href="/walls/#compare">compare all three walls</a>.</p>
+  </Specs>
 
-  <CTA title="Planning a stage or lobby wall?" text="Send us the wall size and the room, and we'll suggest a line, a pixel pitch, a layout and a quote." />
+  <CTA title="Do you set up and tear down?" text="Tell us how often you move, who does the lifting and how much room you have in the trailer. We’ll suggest a size that’s realistic." topic="walls" />
 </Base>
+
+<style>
+  .facts.top { margin-top: 40px; }
+  .wide { padding: clamp(24px, 4vw, 64px) var(--gutter) 24px; }
+  .wide img { margin: auto; width: 100%; max-width: 1500px; }
+  .photos { padding-bottom: 24px; }
+</style>

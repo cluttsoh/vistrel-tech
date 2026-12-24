@@ -1,0 +1,26 @@
+---
+// Vistrel Cloud on the poster pages. Posters only: never use it on a wall page.
+interface Props { title?: string; text?: string }
+const {
+  title = 'You run it from Vistrel Cloud',
+  text = 'Every Vistrel poster comes with our app. Change what’s showing, plan the next few weeks or put up an emergency message, all from a laptop or phone.',
+} = Astro.props;
+---
+<section class="paper">
+  <div class="w band">
+    <div class="copy">
+      <h2>{title}</h2>
+      <p class="lead">{text}</p>
+      <a class="go" href="/cloud/">See how the app works</a>
+    </div>
+    <img src="/images/home.webp" alt="Vistrel Cloud home screen with a live preview of every poster in a church" width="1600" height="1000" loading="lazy" />
+  </div>
+</section>
+
+<style>
+  .band { display: grid; grid-template-columns: 1fr 1.35fr; gap: 40px 72px; align-items: center; padding-block: clamp(64px, 7vw, 116px); }
+  h2 { font-size: clamp(29px, 3.1vw, 50px); }
+  .lead { margin-top: 20px; }
+  img { border-radius: 8px; width: 100%; }
+  @media (max-width: 860px) { .band { grid-template-columns: 1fr; } }
+</style>

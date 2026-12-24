@@ -1,0 +1,17 @@
+---
+// Opening of a page without a big picture: optional breadcrumb, headline, short text and buttons (slot).
+interface Props { title: string; lead?: string; crumb?: { href: string; label: string } }
+const { title, lead, crumb } = Astro.props;
+---
+<section class="w head">
+  {crumb && <p class="crumb"><a href={crumb.href}>{crumb.label}</a></p>}
+  <h1>{title}</h1>
+  {lead && <p class="lead">{lead}</p>}
+  <slot />
+</section>
+
+<style>
+  .head { padding-block: clamp(40px, 5.4vw, 88px) clamp(48px, 5vw, 80px); }
+  h1 { max-width: 18ch; }
+  .lead { margin-top: 24px; }
+</style>

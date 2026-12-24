@@ -1,0 +1,20 @@
+---
+import type { Faq } from '../data/faqs';
+interface Props { title?: string; items: Faq[]; }
+const { title = 'Common questions', items } = Astro.props;
+---
+<section class="w sec body" id="questions">
+  <h2>{title}</h2>
+  <div class="rows">
+    {items.map((f) => (
+      <div>
+        <h3>{f.q}</h3>
+        <p set:html={f.a} />
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  .rows { margin-top: 44px; }
+</style>

@@ -1,27 +1,44 @@
 export const APP_URL = 'https://app.vistrel.cloud';
 
+// Who we are, as shown in the footer and told to search engines. Keep it identical to the
+// Google Business Profile and any other listing.
+export const COMPANY = {
+  name: 'Vistrel Visual',
+  legalName: 'Worship Tech Resources LLC',
+  description: 'Vistrel Visual supplies LED walls and LED posters for churches, schools and businesses, with planning, installation and the Vistrel Cloud app for posters.',
+  address: {
+    streetAddress: '7044 Fairfield Business Center Drive',
+    addressLocality: 'Fairfield',
+    addressRegion: 'OH',
+    postalCode: '45014',
+    addressCountry: 'US',
+  },
+};
+
 type NavItem = { href: string; label: string; note?: string; children?: NavItem[] };
 export const nav: NavItem[] = [
   {
-    href: '/posters/', label: 'Posters',
+    href: '/posters/', label: 'LED posters',
     children: [
-      { href: '/posters/max/', label: 'Vistrel Poster Max', note: '91" tri-fold, two-sided' },
-      { href: '/posters/essential/', label: 'Vistrel Poster Essential', note: '80" slim poster' },
-      { href: '/posters/#compare', label: 'Compare posters' },
+      { href: '/posters/max/', label: 'Poster Max', note: '91 in, folds into two sides' },
+      { href: '/posters/essential/', label: 'Poster Essential', note: '80 in, slim and light' },
+      { href: '/posters/pro/', label: 'Poster Pro', note: '80 in, our sharpest' },
+      { href: '/posters/#compare', label: 'Compare the posters' },
     ],
   },
   {
-    href: '/walls/', label: 'Walls',
+    href: '/walls/', label: 'LED walls',
     children: [
-      { href: '/walls/essential/', label: 'Vistrel Wall Essential', note: 'Most popular' },
-      { href: '/walls/pro/', label: 'Vistrel Wall Pro', note: 'Fine pitch' },
-      { href: '/walls/tour/', label: 'Vistrel Wall Tour', note: 'Portable' },
-      { href: '/walls/#compare-table', label: 'Compare walls' },
+      { href: '/walls/essential/', label: 'Wall Essential', note: 'What most churches choose' },
+      { href: '/walls/pro/', label: 'Wall Pro', note: 'Finer detail for stages and cameras' },
+      { href: '/walls/tour/', label: 'Wall Tour', note: 'Sets up and packs away' },
+      { href: '/walls/#compare', label: 'Compare the walls' },
     ],
   },
   { href: '/cloud/', label: 'Vistrel Cloud' },
   { href: '/installation/', label: 'Installation' },
-  { href: '/lighting/', label: 'Lighting' },
+  { href: '/guides/', label: 'Guides' },
+  { href: '/about/', label: 'About' },
 ];
 
 export const downloads = {

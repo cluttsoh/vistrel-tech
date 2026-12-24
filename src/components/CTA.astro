@@ -1,29 +1,25 @@
 ---
-interface Props { title?: string; text?: string; }
+interface Props { title?: string; text?: string; topic?: string }
 const {
-  title = 'Ready to light up your space?',
-  text = "Tell us about your building and what you want to show. We'll recommend the right screens and send a quote.",
+  title = 'Tell us about your building',
+  text = 'Let us know where the screens would go and what you’d like to show. We’ll suggest what fits and send you a quote.',
+  topic,
 } = Astro.props;
 ---
-<section class="section tight">
-  <div class="wrap">
-    <div class="cta dark">
-      <div>
-        <h2>{title}</h2>
-        <p>{text}</p>
-      </div>
-      <div class="btn-row" style="margin-top:0">
-        <a href="/contact/" class="btn btn-primary">Get a quote</a>
-        <a href="/contact/?topic=demo" class="btn btn-ghost">Ask for a demo</a>
+<section class="w ask">
+  <div class="two">
+    <h2>{title}</h2>
+    <div>
+      <p class="lead">{text}</p>
+      <div class="row">
+        <a class="btn" href={topic ? `/contact/?topic=${topic}` : '/contact/'}>Get a quote</a>
+        <a class="btn gh" href="/contact/?topic=demo">Ask for a demo</a>
       </div>
     </div>
   </div>
 </section>
 
 <style>
-  .cta { border-radius: 20px; padding: 48px; display: flex; justify-content: space-between; align-items: center; gap: 32px; position: relative; overflow: hidden; }
-  .cta::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: linear-gradient(180deg, #00c6ff, #3b6bff, #9b4dff, #ff3ec9); }
-  .cta h2 { font-size: 1.9rem; margin-bottom: 10px; }
-  .cta p { margin: 0; max-width: 560px; }
-  @media (max-width: 760px) { .cta { flex-direction: column; align-items: flex-start; padding: 36px 28px; } }
+  .ask { padding-block: clamp(56px, 6vw, 96px) clamp(72px, 9vw, 140px); }
+  .two { border-top: 1px solid var(--rule); padding-top: 56px; align-items: start; }
 </style>

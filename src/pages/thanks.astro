@@ -1,13 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
 ---
-<Base title="Thank you" description="Thanks for contacting Vistrel Visual.">
-  <section class="dark page-hero" style="min-height:60vh">
-    <div class="wrap center">
-      <span class="eyebrow">Request sent</span>
-      <h1>Thank you</h1>
-      <p class="lead">We've got your request and will get back to you soon, usually within one business day.</p>
-      <div class="btn-row"><a href="/" class="btn btn-primary">Back to home</a><a href="/cloud/" class="btn btn-ghost">Explore Vistrel Cloud</a></div>
-    </div>
-  </section>
+<Base title="Thank you" description="Thanks for contacting Vistrel Visual." noindex>
+  <div class="tall">
+    <PageHead title="Thanks, we’ve got it" lead="Someone will get back to you soon, usually within one business day.">
+      <div class="row"><a href="/" class="btn">Back to the home page</a><a href="/guides/" class="btn gh">Read our buying guides</a></div>
+    </PageHead>
+  </div>
 </Base>
+
+<style>
+  .tall { min-height: 60vh; }
+</style>

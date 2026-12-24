@@ -1,19 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
 ---
 <Base title="Lighting, coming soon" description="Vistrel Lighting is coming soon: stage and architectural lighting from Vistrel Visual.">
-  <section class="dark page-hero soon">
-    <div class="glow" style="background:#ff3ec9;left:50%;top:-200px;transform:translateX(-50%);opacity:.3"></div>
-    <div class="wrap center">
-      <img src="/brand/Vistrel_Visual_Full_Color_Dark.svg" alt="Vistrel Visual" style="height:46px;width:auto;margin:0 auto 40px" />
-      <span class="eyebrow" style="color:var(--magenta)">Coming soon</span>
-      <h1>Vistrel Lighting</h1>
-      <p class="lead">Stage and architectural lighting is on the way: moving heads, wash, spot, bars and more, chosen with the same care as our screens.</p>
-      <div class="btn-row"><a href="/contact/?topic=lighting" class="btn btn-primary">Tell me when it's ready</a></div>
-    </div>
-  </section>
+  <div class="tall">
+    <PageHead title="Vistrel Lighting is on the way" lead="We’re adding stage and architectural lighting: moving heads, wash, spot, bars and more. We’re choosing it as carefully as we choose our screens.">
+      <div class="row"><a href="/contact/?topic=lighting" class="btn">Tell me when it’s ready</a></div>
+    </PageHead>
+  </div>
 </Base>
 
 <style>
-  .soon { min-height: 70vh; display: flex; align-items: center; }
+  .tall { min-height: 60vh; }
 </style>

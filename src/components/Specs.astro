@@ -1,0 +1,24 @@
+---
+// Specification table. A row with one value applies to every version.
+interface Props { heads: string[][]; rows: string[][]; note?: string; wide?: boolean }
+const { heads, rows, note, wide } = Astro.props;
+---
+<section class="w sec" id="specs">
+  <h2>Specifications</h2>
+  <div class="scroll" tabindex="0" role="region" aria-label="Specifications">
+    <table class:list={{ wide, fit: heads.length < 3 }}>
+      <thead><tr><td></td>{heads.map(([p, code]) => <th scope="col">{p}<small>{code}</small></th>)}</tr></thead>
+      <tbody>
+        {rows.map(([k, ...v]) => (
+          <tr><th scope="row">{k}</th>{v.length === 1 ? <td colspan={heads.length}>{v[0]}</td> : v.map((x) => <td>{x}</td>)}</tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="note">{note} Specifications are for reference and may change without notice.</p>
+  <slot />
+</section>
+
+<style>
+  .scroll { margin-top: 40px; }
+</style>
