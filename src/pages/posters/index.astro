@@ -3,26 +3,26 @@ import Base from '../../layouts/Base.astro';
 import CTA from '../../components/CTA.astro';
 import '../../styles/products.css';
 
-const compare: [string, string, string][] = [
-  ['Screen', '1280 × 1920 mm (about 91 in)', '640 × 1920 mm (80 in)'],
-  ['Shape', 'Tri-fold: one big screen open, two-sided poster folded', 'Single slim portrait screen'],
-  ['Pixel pitch', 'P2.5 or P1.8', 'P1.5 or P1.8'],
-  ['Depth', '50 mm open · 110 mm folded', '43 mm'],
-  ['Weight', '77.5 kg', '29 kg'],
-  ['Brightness', '600 to 700 nits', '600 nits'],
-  ['Stand-out features', 'Two-sided when folded, 2 built-in speakers, 2 HDMI inputs for live video', 'Slimmest and lightest, links up to 6 side by side (optional)'],
-  ['Moves on', '4 heavy-duty 360° wheels', 'Rolling base'],
-  ['Managed with', 'Vistrel Cloud', 'Vistrel Cloud'],
+const compare: [string, string, string, string][] = [
+  ['Best for', 'Stages, lobbies and events where one screen does two jobs', 'Welcome areas, kids check-in and hallways', 'Close viewing, sharp detail and frequent moves'],
+  ['Screen', '1280 × 1920 mm (about 91 in)', '640 × 1920 mm (80 in)', '640 × 1920 mm (80 in)'],
+  ['Shape', 'Tri-fold: one big screen open, two-sided poster folded', 'Single slim portrait screen', 'Folding portrait screen with magnetic hinges'],
+  ['Pixel pitch', 'P2.5 or P1.8', 'P1.5 or P1.8', 'P1.2, P1.5 or P1.8'],
+  ['Depth', '50 mm open · 110 mm folded', '43 mm', '45 mm'],
+  ['Brightness', '600 to 700 nits', '600 nits', '800 nits or more'],
+  ['Grey scale', '14 to 16 bit', '13 to 14 bit', '16 bit'],
+  ['Service', 'Front', 'Rear, tool-free', '100% front'],
+  ['Stand-out features', 'Two-sided when folded, 2 built-in speakers, 2 HDMI inputs for live video', 'Light and slim, links up to 6 side by side (optional)', 'Finest pitch, brightest picture, optional road case with ramp'],
+  ['Managed with', 'Vistrel Cloud', 'Vistrel Cloud', 'Vistrel Cloud'],
 ];
 
 const range = [
-  { name: 'Vistrel Poster Pro', pitches: 'P1.2 · P1.5 · P1.8', codes: 'VP-P12 · VP-P15 · VP-P18', text: 'Finer pixel pitches for close viewing, in the same easy free-standing format.' },
   { name: 'Vistrel Poster Ultra', pitches: 'P1.5 · P1.8 · P2.5', codes: 'VP-U15 · VP-U18 · VP-U25', text: 'Our top-tier poster for showpiece lobbies and high-traffic spaces.' },
   { name: 'Vistrel Poster Tour', pitches: 'P1.8', codes: 'VP-T18', text: 'A foldable poster made to travel, for events, conferences and portable churches.' },
   { name: 'Vistrel Poster Rugged', pitches: 'P1.8', codes: 'VP-R18', text: 'A foldable poster with a tougher COB surface for busy, hands-on spaces.' },
 ];
 ---
-<Base title="LED posters" description="Vistrel LED posters: the tri-fold 91-inch Poster Max and the slim 80-inch Poster Essential, on wheels for lobbies, stages, kids check-in and events, managed with Vistrel Cloud.">
+<Base title="LED posters" description="Vistrel LED posters: the tri-fold 91-inch Poster Max, the slim 80-inch Poster Essential and the fine-pitch Poster Pro, on wheels for lobbies, stages, kids check-in and events, managed with Vistrel Cloud.">
   <section class="dark page-hero">
     <div class="glow" style="background:#00c6ff;right:-220px;top:-260px"></div>
     <div class="wrap split">
@@ -30,7 +30,7 @@ const range = [
         <img src="/brand/Vistrel_Display_Full_Color_Dark.svg" alt="Vistrel Display" style="height:44px;width:auto;margin-bottom:34px" />
         <span class="eyebrow">Digital LED posters</span>
         <h1>Vistrel LED posters</h1>
-        <p class="lead">Bright, sharp LED posters on wheels, managed from your laptop or phone. Choose the slim 80-inch Poster Essential, or the new 91-inch Poster Max that folds into a two-sided poster.</p>
+        <p class="lead">Bright, sharp LED posters on wheels, managed from your laptop or phone. Choose the new 91-inch Poster Max that folds into a two-sided poster, the slim 80-inch Poster Essential, or the fine-pitch Poster Pro.</p>
         <div class="btn-row">
           <a href="/posters/max/" class="btn btn-primary">Meet Poster Max</a>
           <a href="#compare" class="btn btn-ghost light">Compare the posters</a>
@@ -44,9 +44,9 @@ const range = [
     <div class="wrap">
       <div class="center" style="margin-bottom:44px">
         <span class="eyebrow">Choose your poster</span>
-        <h2>Two posters, made for different jobs</h2>
+        <h2>Three posters, made for different jobs</h2>
       </div>
-      <div class="grid g2">
+      <div class="grid g3">
         <a class="card model-card" href="/posters/max/">
           <div class="mc-img dark-bg"><span class="badge tour">New</span><img src="/images/max_wings.svg" alt="Vistrel Poster Max" loading="lazy" /></div>
           <div class="mc-body">
@@ -67,6 +67,16 @@ const range = [
             <span class="more">See Poster Essential →</span>
           </div>
         </a>
+        <a class="card model-card" href="/posters/pro/">
+          <div class="mc-img"><span class="badge pro">Fine pitch</span><img src="/images/pro_poster.svg" alt="Vistrel Poster Pro" loading="lazy" /></div>
+          <div class="mc-body">
+            <h3>Vistrel Poster Pro</h3>
+            <div class="pitch">80" fine pitch · P1.2 · P1.5 · P1.8</div>
+            <p>Our sharpest poster, down to a 1.25 mm pixel pitch, with a brighter 800-nit picture and 16-bit grey scale. Folds on magnetic hinges.</p>
+            <p class="best">Best for spots where people stand close, and for teams that move their screens often.</p>
+            <span class="more">See Poster Pro →</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
@@ -77,15 +87,16 @@ const range = [
       <h2>Compare the posters</h2>
       <div class="table-scroll" style="margin-top:28px">
         <table class="specs compare">
-          <thead><tr><th></th><th>Poster Max<small>VP-M25 · VP-M18</small></th><th>Poster Essential<small>VP-E15 · VP-E18</small></th></tr></thead>
+          <thead><tr><th></th><th>Poster Max<small>VP-M25 · VP-M18</small></th><th>Poster Essential<small>VP-E15 · VP-E18</small></th><th>Poster Pro<small>VP-P12 · VP-P15 · VP-P18</small></th></tr></thead>
           <tbody>
-            {compare.map(([k, a, b]) => <tr><td>{k}</td><td>{a}</td><td>{b}</td></tr>)}
+            {compare.map(([k, a, b, c]) => <tr><td>{k}</td><td>{a}</td><td>{b}</td><td>{c}</td></tr>)}
           </tbody>
         </table>
       </div>
       <div class="btn-row">
         <a href="/posters/max/#specs" class="btn btn-ghost">Poster Max full specs</a>
         <a href="/posters/essential/#specs" class="btn btn-ghost">Poster Essential full specs</a>
+        <a href="/posters/pro/#specs" class="btn btn-ghost">Poster Pro full specs</a>
       </div>
     </div>
   </section>
@@ -94,8 +105,8 @@ const range = [
     <div class="wrap">
       <span class="eyebrow">The full range</span>
       <h2>More Vistrel posters</h2>
-      <p class="lead">Need a finer pitch, a showpiece screen or something made to travel? Ask us about the rest of the range.</p>
-      <div class="grid g4" style="margin-top:36px">
+      <p class="lead">Need a showpiece screen or something made to travel? Ask us about the rest of the range.</p>
+      <div class="grid g3" style="margin-top:36px">
         {range.map((p) => (
           <div class="card range">
             <h3>{p.name}</h3>

@@ -1,0 +1,129 @@
+---
+import Base from '../../layouts/Base.astro';
+import CTA from '../../components/CTA.astro';
+import ModelHero from '../../components/ModelHero.astro';
+import '../../styles/products.css';
+
+const specs: [string, string, string?, string?][] = [
+  ['Pixel pitch', '1.25 mm', '1.538 mm', '1.86 mm'],
+  ['Resolution', '512 × 1536', '416 × 1248', 'Ask us'],
+  ['LED type', 'GOB (SMD1212)'],
+  ['Screen size', '640 × 1920 mm (80 in)'],
+  ['Panel size', '655 × 1936 × 45 mm'],
+  ['Brightness', '800 nits or more'],
+  ['Refresh rate', '3840 Hz'],
+  ['Grey scale', '16 bit'],
+  ['Viewing angle', '160° horizontal and vertical'],
+  ['Module size', '320 × 160 mm'],
+  ['Cabinet', 'Die-cast aluminum'],
+  ['Max / average power', '500 W / 250 W (one standard 120 V circuit)'],
+  ['Input voltage', '100 to 240 V AC'],
+  ['Folding', 'Folds to 173° on magnetic hinges, no screws'],
+  ['Maintenance', '100% front service'],
+  ['LED lifespan', '100,000 hours'],
+  ['Operating', '−30 to 65 °C, 10 to 90% RH'],
+  ['Control', 'NovaStar player, managed with Vistrel Cloud'],
+];
+---
+<Base title="Vistrel Poster Pro" description="Vistrel Poster Pro: a fine-pitch 80-inch LED poster down to 1.25 mm, 800 nits and 16-bit grey scale, with front service and magnetic folding hinges, managed with Vistrel Cloud.">
+  <ModelHero
+    crumb={{ href: '/posters/', label: 'LED posters' }}
+    eyebrow="Fine-pitch LED poster · P1.2 · P1.5 · P1.8"
+    title="Vistrel Poster Pro"
+    lead="Our sharpest poster. Pixel pitches down to 1.25 mm, a brighter 800-nit picture and 16-bit grey scale make text and photos crisp even up close."
+    img="/images/pro_poster.svg" imgAlt="Vistrel Poster Pro" imgW={220} imgH={520} bare
+    topic="posters" glow="#9b4dff"
+  />
+
+  <section class="section tight">
+    <div class="wrap stats">
+      <div class="stat"><b>1.25 mm</b><span>Finest pixel pitch</span></div>
+      <div class="stat"><b>800+ nits</b><span>Bright, even in sunny lobbies</span></div>
+      <div class="stat"><b>16 bit</b><span>Smooth grey scale and color</span></div>
+      <div class="stat"><b>45 mm</b><span>Slim die-cast panel</span></div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:48px">
+        <span class="eyebrow">Poster Pro features</span>
+        <h2>Sharp up close, easy to look after</h2>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg></div>
+          <h3>Fine pitch for close viewing</h3>
+          <p>Choose P1.25, P1.5 or P1.8. At P1.25 the screen packs 512 × 1536 pixels, so small text stays sharp for people standing right in front of it.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></div>
+          <h3>Brighter picture</h3>
+          <p>800 nits or more, 16-bit grey scale and a 160° viewing angle in every direction, for rich color from anywhere in the room.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><path d="M14 7a4 4 0 0 1 5-4l-3 3 2 2 3-3a4 4 0 0 1-5 5L8 18a2 2 0 0 1-3-3z"/></svg></div>
+          <h3>100% front service</h3>
+          <p>Every 320 × 160 mm module comes off from the front, so repairs are quick and the poster can stand close to a wall.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><path d="M4 5l7 2v13l-7-2zM20 5l-7 2v13l7-2z"/></svg></div>
+          <h3>Magnetic folding hinges</h3>
+          <p>The bezel folds to 173° on magnetic hinges with no screws to undo, so it's quick to fold, move and set up again.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="1.5"/><path d="M12 6v12"/></svg></div>
+          <h3>Joins seamlessly</h3>
+          <p>Stand several side by side for one seamless, wider picture, or take off the base and mount it on a wall.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="13" rx="2"/><path d="M8 18v2M16 18v2M4 11h16"/></svg></div>
+          <h3>Made to move</h3>
+          <p>A wheeled base carries it around the building, and an optional road case with a ramp lets one person load it for off-site events.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cloud-band dark">
+        <img src="/brand/Vistrel_Cloud_Full_Color_Dark.svg" alt="Vistrel Cloud" />
+        <div>
+          <h3>Managed with Vistrel Cloud</h3>
+          <p>Like every Vistrel poster, Poster Pro runs on Vistrel Cloud. Change what's showing, plan weeks ahead and send emergency messages from a laptop or phone.</p>
+        </div>
+        <a href="/cloud/" class="btn btn-primary">See Vistrel Cloud</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft" id="specs">
+    <div class="wrap">
+      <span class="eyebrow">Specifications</span>
+      <h2>Vistrel Poster Pro</h2>
+      <div class="table-scroll" style="margin-top:28px">
+        <table class="specs">
+          <thead><tr><th>Model</th><th>P1.2<small>VP-P12</small></th><th>P1.5<small>VP-P15</small></th><th>P1.8<small>VP-P18</small></th></tr></thead>
+          <tbody>
+            {specs.map(([k, a, b, c]) => b ? (
+              <tr><td>{k}</td><td>{a}</td><td>{b}</td><td>{c}</td></tr>
+            ) : (
+              <tr><td>{k}</td><td colspan="3">{a}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Specifications are for reference only and may change without notice. A full Poster Pro spec sheet is on the way; ask us for details.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap center">
+      <p class="lead" style="margin:0 auto 20px">Want one big screen that folds into a two-sided poster? Meet the 91-inch <a href="/posters/max/">Vistrel Poster Max</a>.</p>
+      <a href="/posters/#compare" class="btn btn-ghost">Compare the posters</a>
+    </div>
+  </section>
+
+  <CTA title="Find the right poster" text="Tell us about your space and how many screens you need. We'll recommend a model and send a quote." />
+</Base>

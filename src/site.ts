@@ -7,6 +7,7 @@ export const nav: NavItem[] = [
     children: [
       { href: '/posters/max/', label: 'Vistrel Poster Max', note: '91" tri-fold, two-sided' },
       { href: '/posters/essential/', label: 'Vistrel Poster Essential', note: '80" slim poster' },
+      { href: '/posters/pro/', label: 'Vistrel Poster Pro', note: '80" fine pitch' },
       { href: '/posters/#compare', label: 'Compare posters' },
     ],
   },
