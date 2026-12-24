@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CTA from '../../components/CTA.astro';
+import Faq from '../../components/Faq.astro';
+import { posterFaqs } from '../../data/faqs';
 import '../../styles/products.css';
 
 const compare: [string, string, string][] = [
@@ -22,7 +24,7 @@ const range = [
   { name: 'Vistrel Poster Rugged', pitches: 'P1.8', codes: 'VP-R18', text: 'A foldable poster with a tougher COB surface for busy, hands-on spaces.' },
 ];
 ---
-<Base title="LED posters" description="Vistrel LED posters: the tri-fold 91-inch Poster Max and the slim 80-inch Poster Essential, on wheels for lobbies, stages, kids check-in and events, managed with Vistrel Cloud.">
+<Base title="LED Posters for Church Lobbies and Events" description="Vistrel LED posters: the tri-fold 91-inch Poster Max and the slim 80-inch Poster Essential, on wheels for lobbies, stages, kids check-in and events, managed with Vistrel Cloud." crumbs={[{ href: '/posters/', label: 'LED posters' }]}>
   <section class="dark page-hero">
     <div class="glow" style="background:#00c6ff;right:-220px;top:-260px"></div>
     <div class="wrap split">
@@ -120,6 +122,8 @@ const range = [
       </div>
     </div>
   </section>
+
+  <Faq title="LED poster questions" items={posterFaqs} />
 
   <CTA title="Find the right poster" text="Tell us about your space and how many screens you need. We'll recommend a model and send a quote." />
 </Base>

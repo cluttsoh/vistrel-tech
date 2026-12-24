@@ -1,5 +1,20 @@
 export const APP_URL = 'https://app.vistrel.cloud';
 
+// Who we are, as shown in the footer and told to search engines. Keep it identical to the
+// Google Business Profile and any other listing.
+export const COMPANY = {
+  name: 'Vistrel Visual',
+  legalName: 'Worship Tech Resources LLC',
+  description: 'Vistrel Visual supplies LED walls and LED posters for churches, schools and businesses, with planning, installation and the Vistrel Cloud app for posters.',
+  address: {
+    streetAddress: '7044 Fairfield Business Center Drive',
+    addressLocality: 'Fairfield',
+    addressRegion: 'OH',
+    postalCode: '45014',
+    addressCountry: 'US',
+  },
+};
+
 type NavItem = { href: string; label: string; note?: string; children?: NavItem[] };
 export const nav: NavItem[] = [
   {

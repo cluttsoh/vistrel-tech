@@ -16,6 +16,9 @@ Marketing site for Vistrel Visual: LED posters, LED walls, installation, lightin
 
 - `src/pages/` one file per page
 - `src/site.ts` app link, nav and download links
+- `src/content/guides/` buying guides, one Markdown file each, published at `/guides/<file name>/`
+- `src/components/Seo.astro` page titles, descriptions, link previews and structured data. Keep it in the layout through any redesign
+- `src/data/faqs.ts` questions on the posters and walls pages
 - `src/styles/global.css` brand colours and type (Montserrat headings, Inter body)
 - `public/brand/` SVG logos straight from the Vistrel brand pack (never retype the logo)
 - `public/images/` product photos and Vistrel Cloud screenshots (same sources as the spec sheets)
