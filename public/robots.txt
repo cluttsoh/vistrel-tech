@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.vistrel.tech/sitemap-index.xml
+Sitemap: https://vistrel.tech/sitemap-index.xml

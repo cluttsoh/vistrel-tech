@@ -13,7 +13,7 @@ function withGuideDate(item) {
 }
 
 export default defineConfig({
-  site: 'https://www.vistrel.tech',
+  site: 'https://vistrel.tech',
   integrations: [sitemap({ filter: (page) => !page.endsWith('/thanks/'), serialize: withGuideDate })],
   build: { format: 'directory' },
 });
