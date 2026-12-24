@@ -1,6 +1,7 @@
 ---
-import { APP_URL, downloads } from '../site';
+import { APP_URL, COMPANY, downloads } from '../site';
 const year = new Date().getFullYear();
+const { streetAddress, addressLocality, addressRegion, postalCode } = COMPANY.address;
 ---
 <footer class="dark site-footer">
   <div class="spectrum-bar"></div>
@@ -21,6 +22,7 @@ const year = new Date().getFullYear();
     <div>
       <h4>Help</h4>
       <ul>
+        <li><a href="/guides/">Buying guides</a></li>
         <li><a href="/installation/">Installation</a></li>
         <li><a href="/contact/">Get a quote</a></li>
         <li><a href={APP_URL}>Log in to Vistrel Cloud</a></li>
@@ -38,7 +40,7 @@ const year = new Date().getFullYear();
     </div>
   </div>
   <div class="wrap legal">
-    <span>© {year} Vistrel Visual. A Worship Tech Resources company.</span>
+    <span>© {year} Vistrel Visual. A Worship Tech Resources company.<br />{COMPANY.legalName}, {streetAddress}, {addressLocality}, {addressRegion} {postalCode}</span>
     <span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span>
   </div>
 </footer>

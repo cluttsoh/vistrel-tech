@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CTA from '../../components/CTA.astro';
+import Faq from '../../components/Faq.astro';
+import { wallFaqs } from '../../data/faqs';
 import '../../styles/products.css';
 
 const compare: [string, string, string, string][] = [
@@ -17,14 +19,14 @@ const compare: [string, string, string, string][] = [
   ['Runs from', 'NovaStar processor + your presentation software', 'NovaStar processor + your presentation software', 'NovaStar processor + your presentation software'],
 ];
 ---
-<Base title="LED walls" description="Vistrel Wall Essential, Wall Pro and Wall Tour: modular indoor LED walls for stages, sanctuaries, gyms, lobbies and event spaces, driven by a NovaStar processor and your presentation software.">
+<Base title="LED Walls for Churches, Stages and Gyms" description="Indoor LED walls for church stages, sanctuaries, gyms and lobbies. Compare Wall Essential, Wall Pro and Wall Tour, P1.5 to P3.9, run from ProPresenter or similar." crumbs={[{ href: '/walls/', label: 'LED walls' }]}>
   <section class="dark page-hero">
     <div class="glow" style="background:#9b4dff;left:-240px;top:-260px"></div>
     <div class="wrap">
       <img src="/brand/Vistrel_Display_Full_Color_Dark.svg" alt="Vistrel Display" style="height:44px;width:auto;margin-bottom:34px" />
       <span class="eyebrow">Modular indoor LED walls · P1.5 to P3.9</span>
       <h1>Vistrel LED walls</h1>
-      <p class="lead">LED walls for stages, sanctuaries, gyms, lobbies and event spaces. Three lines, one goal: a bright, seamless picture that fits your room, whether it stays up for years or moves every weekend.</p>
+      <p class="lead">LED walls for church stages, sanctuaries, gyms, lobbies and event spaces. Three lines, one goal: a bright, seamless picture that fits your room, whether it stays up for years or moves every weekend.</p>
       <div class="btn-row">
         <a href="/contact/?topic=walls" class="btn btn-primary">Plan a wall with us</a>
         <a href="#compare-table" class="btn btn-ghost light">Compare the walls</a>
@@ -136,6 +138,8 @@ const compare: [string, string, string, string][] = [
       <p class="note center" style="margin-top:24px">Want to run digital signage instead? <a href="/posters/">Vistrel posters</a> are managed with the Vistrel Cloud app.</p>
     </div>
   </section>
+
+  <Faq title="LED wall questions" items={wallFaqs} />
 
   <CTA title="Planning a stage or lobby wall?" text="Send us the wall size and the room, and we'll suggest a line, a pixel pitch, a layout and a quote." />
 </Base>

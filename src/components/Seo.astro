@@ -1,0 +1,68 @@
+---
+// Everything search engines, AI assistants and link previews read from the page head.
+// Keep this component in the layout whatever the site looks like.
+import { COMPANY } from '../site';
+
+interface Props {
+  title: string;
+  description: string;
+  noindex?: boolean;
+  crumbs?: { href: string; label: string }[]; // pages above this one, then this one
+  article?: { published: Date; updated: Date };
+}
+const { title, description, noindex = false, crumbs, article } = Astro.props;
+const abs = (path: string) => new URL(path, Astro.site).href;
+const fullTitle = title.includes('Vistrel') ? title : `${title} | Vistrel Visual`;
+const canonical = abs(Astro.url.pathname);
+const orgId = abs('/#organization');
+
+const graph: Record<string, unknown>[] = [
+  {
+    '@type': 'Organization',
+    '@id': orgId,
+    name: COMPANY.name,
+    alternateName: 'Vistrel',
+    legalName: COMPANY.legalName,
+    url: abs('/'),
+    logo: abs('/brand/logo-512.png'),
+    description: COMPANY.description,
+    address: { '@type': 'PostalAddress', ...COMPANY.address },
+    contactPoint: { '@type': 'ContactPoint', contactType: 'sales', url: abs('/contact/') },
+  },
+  { '@type': 'WebSite', '@id': abs('/#website'), name: COMPANY.name, url: abs('/'), publisher: { '@id': orgId } },
+];
+if (crumbs) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: [{ href: '/', label: 'Home' }, ...crumbs].map((c, i) => ({
+      '@type': 'ListItem', position: i + 1, name: c.label, item: abs(c.href),
+    })),
+  });
+}
+if (article) {
+  graph.push({
+    '@type': 'Article',
+    headline: title,
+    description,
+    image: abs('/images/og.jpg'),
+    datePublished: article.published.toISOString(),
+    dateModified: article.updated.toISOString(),
+    author: { '@id': orgId },
+    publisher: { '@id': orgId },
+    mainEntityOfPage: canonical,
+  });
+}
+// Escape "<" so page text can never close the script tag.
+const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+---
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+{noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+<meta property="og:type" content={article ? 'article' : 'website'} />
+<meta property="og:site_name" content={COMPANY.name} />
+<meta property="og:title" content={fullTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={abs('/images/og.jpg')} />
+<meta name="twitter:card" content="summary_large_image" />
+{!noindex && <script is:inline type="application/ld+json" set:html={jsonLd} />}

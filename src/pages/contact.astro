@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Get a quote" description="Ask Vistrel Visual for a quote or a demo of LED posters, LED walls and Vistrel Cloud.">
+<Base title="Get a Quote for an LED Wall or LED Posters" description="Ask for a quote or a demo of LED walls, LED posters and Vistrel Cloud. Tell us about your room and we usually reply within one business day." crumbs={[{ href: '/contact/', label: 'Get a quote' }]}>
   <section class="dark page-hero" style="padding-bottom:64px">
     <div class="wrap">
       <span class="eyebrow">Contact</span>
@@ -39,6 +39,18 @@ import Base from '../layouts/Base.astro';
         </div>
         <label>How many screens, roughly? (optional)<input name="screens" inputmode="numeric" /></label>
         <label>Tell us about your space<textarea name="message" rows="5" placeholder="Where the screens will go, room size, timing, anything else that helps."></textarea></label>
+        <label>How did you find us? (optional)
+          <select name="found_us">
+            <option value="">Choose one</option>
+            <option>Google or another search engine</option>
+            <option>ChatGPT or another AI assistant</option>
+            <option>Another church or a friend</option>
+            <option>Social media</option>
+            <option>An event or conference</option>
+            <option>Already a customer</option>
+            <option>Something else</option>
+          </select>
+        </label>
         <button type="submit" class="btn btn-primary">Send request</button>
         <p class="note">We only use your details to reply to you. See our <a href="/privacy/">privacy policy</a>.</p>
       </form>
