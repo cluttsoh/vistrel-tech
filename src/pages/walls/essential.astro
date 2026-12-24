@@ -1,0 +1,92 @@
+---
+import Base from '../../layouts/Base.astro';
+import CTA from '../../components/CTA.astro';
+import ModelHero from '../../components/ModelHero.astro';
+import { downloads } from '../../site';
+import '../../styles/products.css';
+import { essHead, essRows, essShared } from '../../data/walls';
+---
+<Base title="Vistrel Wall Essential" description="Vistrel Wall Essential: our most popular indoor LED wall, with front service, seamless 45° corners and a High Bright option, run from a NovaStar processor and your presentation software.">
+  <ModelHero
+    crumb={{ href: '/walls/', label: 'LED walls' }}
+    eyebrow="Most popular · P1.9 · P2.6 · P3.9"
+    title="Vistrel Wall Essential"
+    lead="Our everyday workhorse for sanctuaries, gyms, classrooms and conference rooms. Front service, seamless 45° corners and a high-brightness option for sunny rooms and window displays. Most churches choose P1.9 or P2.6."
+    img="/images/we_pair_white.webp" imgAlt="Vistrel Wall Essential 500 × 1000 and 500 × 500 panels" imgW={1254} imgH={1516}
+    topic="walls" sheet={downloads.wallEssentialSheet} glow="#3b6bff"
+  />
+
+  <section class="section">
+    <div class="wrap">
+      <div class="split ess-head">
+        <div>
+          <span class="eyebrow">Vistrel Wall Essential</span>
+          <h2>Bright, simple and built for every day</h2>
+          <p>Two panel sizes, 500 × 500 and 500 × 1000 mm, mix and match to build almost any wall shape, with modules that swap from the front.</p>
+        </div>
+        <div class="ess-img"><img src="/images/we_back_white.webp" alt="Back of a Vistrel Wall Essential wall built from 500 × 500 panels" width="1847" height="938" loading="lazy" /></div>
+      </div>
+      <div class="grid g3" style="margin-top:32px">
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><path d="M4 20V8l8-4v16M12 4l8 4v12"/></svg></div>
+          <h3>Seamless corners</h3>
+          <p>Custom 45° panels join two walls with no gap, so a wall can wrap a corner or a column.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></div>
+          <h3>High Bright option</h3>
+          <p>P1.9 and P2.6 come in a 4000 to 4500 nit version for bright lobbies and window-facing displays.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><path d="M14 7a4 4 0 0 1 5-4l-3 3 2 2 3-3a4 4 0 0 1-5 5L8 18a2 2 0 0 1-3-3z"/></svg></div>
+          <h3>Front service</h3>
+          <p>Modules come off from the front, and built-in monitoring points straight to anything that needs attention.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg></div>
+          <h3>Flat and precise</h3>
+          <p>Die-cast aluminium panels are light and accurate, for a flat, even picture edge to edge.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg></div>
+          <h3>Camera friendly</h3>
+          <p>3840 Hz or higher refresh and a 160° viewing angle look great in the room and on the livestream.</p>
+        </div>
+        <div class="card">
+          <div class="icon-dot"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14"/></svg></div>
+          <h3>Install it your way</h3>
+          <p>Stack it, mount it on a wall or recess it flush. Upgrade the resolution later by swapping modules.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft" id="specs">
+    <div class="wrap">
+      <span class="eyebrow">Specifications</span>
+      <h2>Vistrel Wall Essential</h2>
+      <div class="table-scroll" style="margin-top:28px">
+        <table class="specs wide">
+          <thead><tr><th>Model</th>{essHead.map(([p, c]) => <th>{p}<small>{c}</small></th>)}</tr></thead>
+          <tbody>
+            {essRows.map(([k, ...v]) => <tr><td>{k}</td>{v.map((x) => <td>{x}</td>)}</tr>)}
+            {essShared.map(([k, v]) => <tr><td>{k}</td><td colspan="5">{v}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">P1.9 and P2.6 are the most popular choices. Specifications are for reference only and may change without notice. Power figures ±15%.</p>
+      <a href={downloads.wallEssentialSheet.href} class="btn btn-ghost" style="margin-top:12px" download>Download the Wall Essential spec sheet (PDF, {downloads.wallEssentialSheet.size})</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap center">
+      <span class="eyebrow">How it connects</span>
+      <h2>Runs from the software you already use</h2>
+      <p class="lead" style="margin:0 auto 20px">Your presentation computer sends the picture, and a NovaStar processor maps it across every panel, so lyrics, slides and video play exactly as you built them.</p>
+      <div class="btn-row" style="justify-content:center"><a href="/walls/#connects" class="btn btn-ghost">How it works</a><a href="/walls/#compare-table" class="btn btn-ghost">Compare the walls</a></div>
+    </div>
+  </section>
+
+  <CTA title="Planning a stage or lobby wall?" text="Send us the wall size and the room, and we'll suggest a line, a pixel pitch, a layout and a quote." />
+</Base>

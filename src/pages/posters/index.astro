@@ -1,0 +1,134 @@
+---
+import Base from '../../layouts/Base.astro';
+import CTA from '../../components/CTA.astro';
+import '../../styles/products.css';
+
+const compare: [string, string, string][] = [
+  ['Screen', '1280 × 1920 mm (about 91 in)', '640 × 1920 mm (80 in)'],
+  ['Shape', 'Tri-fold: one big screen open, two-sided poster folded', 'Single slim portrait screen'],
+  ['Pixel pitch', 'P2.5 or P1.8', 'P1.5 or P1.8'],
+  ['Depth', '50 mm open · 110 mm folded', '43 mm'],
+  ['Weight', '77.5 kg', '29 kg'],
+  ['Brightness', '600 to 700 nits', '600 nits'],
+  ['Stand-out features', 'Two-sided when folded, 2 built-in speakers, 2 HDMI inputs for live video', 'Slimmest and lightest, links up to 6 side by side (optional)'],
+  ['Moves on', '4 heavy-duty 360° wheels', 'Rolling base'],
+  ['Managed with', 'Vistrel Cloud', 'Vistrel Cloud'],
+];
+
+const range = [
+  { name: 'Vistrel Poster Pro', pitches: 'P1.2 · P1.5 · P1.8', codes: 'VP-P12 · VP-P15 · VP-P18', text: 'Finer pixel pitches for close viewing, in the same easy free-standing format.' },
+  { name: 'Vistrel Poster Ultra', pitches: 'P1.5 · P1.8 · P2.5', codes: 'VP-U15 · VP-U18 · VP-U25', text: 'Our top-tier poster for showpiece lobbies and high-traffic spaces.' },
+  { name: 'Vistrel Poster Tour', pitches: 'P1.8', codes: 'VP-T18', text: 'A foldable poster made to travel, for events, conferences and portable churches.' },
+  { name: 'Vistrel Poster Rugged', pitches: 'P1.8', codes: 'VP-R18', text: 'A foldable poster with a tougher COB surface for busy, hands-on spaces.' },
+];
+---
+<Base title="LED posters" description="Vistrel LED posters: the tri-fold 91-inch Poster Max and the slim 80-inch Poster Essential, on wheels for lobbies, stages, kids check-in and events, managed with Vistrel Cloud.">
+  <section class="dark page-hero">
+    <div class="glow" style="background:#00c6ff;right:-220px;top:-260px"></div>
+    <div class="wrap split">
+      <div>
+        <img src="/brand/Vistrel_Display_Full_Color_Dark.svg" alt="Vistrel Display" style="height:44px;width:auto;margin-bottom:34px" />
+        <span class="eyebrow">Digital LED posters</span>
+        <h1>Vistrel LED posters</h1>
+        <p class="lead">Bright, sharp LED posters on wheels, managed from your laptop or phone. Choose the slim 80-inch Poster Essential, or the new 91-inch Poster Max that folds into a two-sided poster.</p>
+        <div class="btn-row">
+          <a href="/posters/max/" class="btn btn-primary">Meet Poster Max</a>
+          <a href="#compare" class="btn btn-ghost light">Compare the posters</a>
+        </div>
+      </div>
+      <div class="hero-pair"><img src="/images/max_wings.svg" alt="Vistrel Poster Max" width="360" height="460" /><img src="/images/gp_front_cut.webp" alt="Vistrel Poster Essential" width="623" height="1751" /></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:44px">
+        <span class="eyebrow">Choose your poster</span>
+        <h2>Two posters, made for different jobs</h2>
+      </div>
+      <div class="grid g2">
+        <a class="card model-card" href="/posters/max/">
+          <div class="mc-img dark-bg"><span class="badge tour">New</span><img src="/images/max_wings.svg" alt="Vistrel Poster Max" loading="lazy" /></div>
+          <div class="mc-body">
+            <h3>Vistrel Poster Max</h3>
+            <div class="pitch">91" tri-fold · P2.5 · P1.8</div>
+            <p>One big screen when it's open, two posters when it's folded, with a different picture on the front and the back. Speakers built in.</p>
+            <p class="best">Best for stage backdrops, lobbies and events where one screen needs to do two jobs.</p>
+            <span class="more">See Poster Max →</span>
+          </div>
+        </a>
+        <a class="card model-card" href="/posters/essential/">
+          <div class="mc-img"><span class="badge">Everyday</span><img src="/images/gp_front_cut.webp" alt="Vistrel Poster Essential" loading="lazy" /></div>
+          <div class="mc-body">
+            <h3>Vistrel Poster Essential</h3>
+            <div class="pitch">80" slim poster · P1.5 · P1.8</div>
+            <p>A slim, light LED poster on wheels that fits almost anywhere. Link up to six side by side for one big picture.</p>
+            <p class="best">Best for welcome areas, kids check-in, hallways and anywhere you need a screen that moves easily.</p>
+            <span class="more">See Poster Essential →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft" id="compare">
+    <div class="wrap">
+      <span class="eyebrow">Side by side</span>
+      <h2>Compare the posters</h2>
+      <div class="table-scroll" style="margin-top:28px">
+        <table class="specs compare">
+          <thead><tr><th></th><th>Poster Max<small>VP-M25 · VP-M18</small></th><th>Poster Essential<small>VP-E15 · VP-E18</small></th></tr></thead>
+          <tbody>
+            {compare.map(([k, a, b]) => <tr><td>{k}</td><td>{a}</td><td>{b}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <div class="btn-row">
+        <a href="/posters/max/#specs" class="btn btn-ghost">Poster Max full specs</a>
+        <a href="/posters/essential/#specs" class="btn btn-ghost">Poster Essential full specs</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <span class="eyebrow">The full range</span>
+      <h2>More Vistrel posters</h2>
+      <p class="lead">Need a finer pitch, a showpiece screen or something made to travel? Ask us about the rest of the range.</p>
+      <div class="grid g4" style="margin-top:36px">
+        {range.map((p) => (
+          <div class="card range">
+            <h3>{p.name}</h3>
+            <div class="pitch">{p.pitches}</div>
+            <p>{p.text}</p>
+            <div class="codes">{p.codes}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft" style="padding-top:0">
+    <div class="wrap">
+      <div class="cloud-band dark">
+        <img src="/brand/Vistrel_Cloud_Full_Color_Dark.svg" alt="Vistrel Cloud" />
+        <div>
+          <h3>Every poster runs on Vistrel Cloud</h3>
+          <p>Change what's showing, plan weeks ahead and send emergency messages from a laptop or phone.</p>
+        </div>
+        <a href="/cloud/" class="btn btn-primary">See Vistrel Cloud</a>
+      </div>
+    </div>
+  </section>
+
+  <CTA title="Find the right poster" text="Tell us about your space and how many screens you need. We'll recommend a model and send a quote." />
+</Base>
+
+<script is:inline>
+  // Old links pointed at sections of this page; send them to the new model pages.
+  (function () {
+    var map = { '#max': '/posters/max/', '#max-specs': '/posters/max/#specs', '#essential': '/posters/essential/', '#specs': '/posters/essential/#specs' };
+    var to = map[location.hash];
+    if (to) location.replace(to);
+  })();
+</script>

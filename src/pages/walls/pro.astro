@@ -1,0 +1,82 @@
+---
+import Base from '../../layouts/Base.astro';
+import CTA from '../../components/CTA.astro';
+import ModelHero from '../../components/ModelHero.astro';
+import { downloads } from '../../site';
+import '../../styles/products.css';
+import { proHead, proRows, proShared } from '../../data/walls';
+---
+<Base title="Vistrel Wall Pro" description="Vistrel Wall Pro: fine-pitch indoor LED wall panels down to 1.5 mm, ultra-thin 40 mm die-cast cabinets, curves and two-sided builds, run from a NovaStar processor.">
+  <ModelHero
+    crumb={{ href: '/walls/', label: 'LED walls' }}
+    eyebrow="Fine pitch · P1.5 · P1.9 · P2.6 · P2.9"
+    title="Vistrel Wall Pro"
+    lead="The step up for stages and camera-heavy rooms. Ultra-thin 40 mm panels, fine pitches down to 1.5 mm, curves, two-sided builds and 7680 Hz refresh options."
+    img="/images/ra_cabinet.webp" imgAlt="Vistrel Wall Pro panel, back and front"
+    topic="walls" sheet={downloads.wallProSheet} glow="#9b4dff"
+  />
+
+  <section class="section">
+    <div class="wrap">
+      <span class="eyebrow">Vistrel Wall Pro</span>
+      <h2 style="margin-bottom:48px">Build the wall your stage needs</h2>
+      <div class="split" style="margin-bottom:72px">
+        <div class="photo"><img src="/images/ra_magnetic.webp" alt="Magnetic front-service modules" loading="lazy" /></div>
+        <div>
+          <h3>Front maintenance</h3>
+          <p>Modules, power supplies and signal parts all service from the front. Magnetic modules come off in seconds, so the wall is back up fast.</p>
+        </div>
+      </div>
+      <div class="split flip" style="margin-bottom:72px">
+        <div class="photo"><img src="/images/ra_dual.webp" alt="Two-sided LED wall" loading="lazy" /></div>
+        <div>
+          <h3>Two-sided display</h3>
+          <p>Show the same or different content front and back. Reach people coming from both directions.</p>
+        </div>
+      </div>
+      <div class="split" style="margin-bottom:72px">
+        <div class="photo"><img src="/images/ra_curve.webp" alt="Curved LED wall" loading="lazy" /></div>
+        <div>
+          <h3>Curved splicing</h3>
+          <p>Optional curved cabinets adjust to −7.5°, −5°, 0° or +5° for wrap-around stage designs.</p>
+        </div>
+      </div>
+      <div class="split flip">
+        <div class="photo"><img src="/images/ra_profiles.webp" alt="Mounting options" loading="lazy" /></div>
+        <div>
+          <h3>Fast install, many ways</h3>
+          <p>Fixed, hung, hoisted, ceiling-mounted or stacked. Fits standard 40 × 40 mm aluminium profiles for quick event builds. Custom backplates hide cables for a clean look.</p>
+          <a href={downloads.wallProSheet.href} class="btn btn-ghost" style="margin-top:12px" download>Download the Wall Pro spec sheet (PDF, {downloads.wallProSheet.size})</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft" id="specs">
+    <div class="wrap">
+      <span class="eyebrow">Specifications</span>
+      <h2>Vistrel Wall Pro</h2>
+      <div class="table-scroll" style="margin-top:28px">
+        <table class="specs">
+          <thead><tr><th>Model</th>{proHead.map(([p, c]) => <th>{p}<small>{c}</small></th>)}</tr></thead>
+          <tbody>
+            {proRows.map(([k, ...v]) => <tr><td>{k}</td>{v.map((x) => <td>{x}</td>)}</tr>)}
+            {proShared.map(([k, v]) => <tr><td>{k}</td><td colspan="4">{v}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Specifications are for reference only and may change without notice.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap center">
+      <span class="eyebrow">How it connects</span>
+      <h2>Runs from the software you already use</h2>
+      <p class="lead" style="margin:0 auto 20px">Your presentation computer sends the picture, and a NovaStar processor maps it across every panel, so lyrics, slides and video play exactly as you built them.</p>
+      <div class="btn-row" style="justify-content:center"><a href="/walls/#connects" class="btn btn-ghost">How it works</a><a href="/walls/#compare-table" class="btn btn-ghost">Compare the walls</a></div>
+    </div>
+  </section>
+
+  <CTA title="Planning a stage or lobby wall?" text="Send us the wall size and the room, and we'll suggest a line, a pixel pitch, a layout and a quote." />
+</Base>

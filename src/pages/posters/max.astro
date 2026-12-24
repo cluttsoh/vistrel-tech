@@ -1,0 +1,150 @@
+---
+import Base from '../../layouts/Base.astro';
+import CTA from '../../components/CTA.astro';
+import ModelHero from '../../components/ModelHero.astro';
+import '../../styles/products.css';
+import { downloads } from '../../site';
+
+const specs: [string, string, string?][] = [
+  ['Pixel pitch', '1.53 mm', '1.86 mm'],
+  ['Resolution', '416 × 1248', '344 × 1032'],
+  ['LED type', 'GOB'],
+  ['Screen size', '640 × 1920 mm (80 in)'],
+  ['Overall, unfolded', '668 × 2077 × 450 mm'],
+  ['Overall, folded', '668 × 1111.5 × 450 mm'],
+  ['Cabinet depth', '43 mm'],
+  ['Weight', '29 kg'],
+  ['Brightness', '600 nits'],
+  ['Refresh rate', '3840 Hz'],
+  ['Scan rate', '1/52', '1/43'],
+  ['Grey scale', '13 to 14 bit'],
+  ['Contrast', '4000:1'],
+  ['Max power', '520 W', '500 W'],
+  ['Connections', 'USB, USB 2.0, RJ45, SIM, power, one-key power switch'],
+  ['Playback', 'LAN, USB, Wi-Fi, app, cloud'],
+  ['Splicing', 'Up to 6 screens via HDMI (optional)'],
+];
+
+const maxSpecs: [string, string, string?][] = [
+  ['Pixel pitch', '2.5 mm', '1.86 mm'],
+  ['LED type', 'GOB'],
+  ['Module size', '320 × 160 mm'],
+  ['Screen size, open', '1280 × 1920 mm (about 91 in)'],
+  ['Overall, open', '1280 × 2070 mm with base'],
+  ['Depth', '50 mm open · 110 mm folded'],
+  ['Weight', '77.5 kg'],
+  ['Brightness', '600 nits', '700 nits'],
+  ['Refresh rate', '3840 Hz or higher'],
+  ['Grey scale', '14 to 16 bit'],
+  ['Contrast', '8000:1'],
+  ['Color temperature', '3200 to 9000 K'],
+  ['Viewing angle', '160° horizontal and vertical'],
+  ['Best viewing distance', '3 to 20 m'],
+  ['Content', 'Vistrel Cloud, app, Ethernet, Wi-Fi, USB, 4G (optional)'],
+  ['Connections', 'HDMI in × 2, USB × 1, Ethernet, Wi-Fi'],
+  ['Sound', '2 built-in speakers, 3.5 mm audio out'],
+  ['Power', '100 to 240 V AC, 220 W average'],
+  ['LED lifespan', '100,000 hours'],
+  ['Wheels', '4 × 360° heavy-duty'],
+];
+
+const range = [
+  { name: 'Vistrel Poster Pro', pitches: 'P1.2 · P1.5 · P1.8', codes: 'VP-P12 · VP-P15 · VP-P18', text: 'Finer pixel pitches for close viewing, in the same easy free-standing format.' },
+  { name: 'Vistrel Poster Ultra', pitches: 'P1.5 · P1.8 · P2.5', codes: 'VP-U15 · VP-U18 · VP-U25', text: 'Our top-tier poster for showpiece lobbies and high-traffic spaces.' },
+  { name: 'Vistrel Poster Tour', pitches: 'P1.8', codes: 'VP-T18', text: 'A foldable poster made to travel, for events, conferences and portable churches.' },
+  { name: 'Vistrel Poster Rugged', pitches: 'P1.8', codes: 'VP-R18', text: 'A foldable poster with a tougher COB surface for busy, hands-on spaces.' },
+];
+---
+<Base title="Vistrel Poster Max" description="Vistrel Poster Max: a tri-fold LED poster that opens into one 91-inch screen or folds into a two-sided poster, with built-in speakers, managed with Vistrel Cloud.">
+  <section class="dark page-hero max">
+    <div class="glow" style="background:#9b4dff;left:-260px;top:-200px"></div>
+    <div class="wrap split">
+      <div>
+        <div class="crumbs"><a href="/posters/">LED posters</a> / Vistrel Poster Max</div>
+        <span class="eyebrow">New · Tri-fold LED poster · P2.5 · P1.8</span>
+        <h1 class="max-title">Vistrel Poster Max</h1>
+        <p class="lead">One big screen when it's open. Two posters when it's folded. Open it into a single 91-inch screen for the stage or lobby, or fold it into a tower with a different picture on the front and the back.</p>
+        <div class="btn-row">
+          <a href="/contact/?topic=posters" class="btn btn-primary">Get a quote</a>
+          <a href={downloads.maxSheet.href} class="btn btn-ghost light" download>Download spec sheet (PDF, {downloads.maxSheet.size})</a>
+        </div>
+      </div>
+      <div class="max-art"><img src="/images/max_wings.svg" alt="Vistrel Poster Max with its side panels swinging open" width="360" height="460" /></div>
+    </div>
+    <div class="wrap stats max-stats">
+      <div class="stat"><b>91"</b><span>1280 × 1920 mm screen</span></div>
+      <div class="stat"><b>50 mm</b><span>Thin open, 110 mm folded</span></div>
+      <div class="stat"><b>3840 Hz</b><span>Flicker-free on camera</span></div>
+      <div class="stat"><b>8000:1</b><span>Deep contrast</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <div class="photo"><img src="/images/max_two_sides.svg" alt="Poster Max folded: the front shows a welcome and children's check-in directions, the back says thank you for visiting" width="420" height="470" loading="lazy" /></div>
+      <div>
+        <span class="eyebrow">What makes it different</span>
+        <h2>Fold it, and it's two posters in one</h2>
+        <p>Folded, Poster Max shows a different picture on each side, so people coming from either direction see a message meant for them. Greet guests on the front with a welcome and directions to children's check-in, and thank them for visiting on the back as they head out.</p>
+        <p>Open it back up and the three panels become one seamless 1280 × 1920 mm screen for stage backdrops and big moments.</p>
+        <p>In Vistrel Cloud, one switch tells the app it's open or folded. Folded, the front and the back each get their own playlist.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap">
+      <div class="center" style="margin-bottom:48px">
+        <span class="eyebrow">Poster Max features</span>
+        <h2>One big screen, or a tower that turns heads</h2>
+      </div>
+      <div class="grid g3">
+        <div class="card feat"><div class="feat-art"><img src="/images/max_open.svg" alt="Poster Max open as one big screen" loading="lazy" /></div><h3>Open: one big screen</h3><p>Three panels open into one seamless 91-inch screen for stage backdrops, lobbies and big moments.</p></div>
+        <div class="card feat"><div class="feat-art"><img src="/images/max_folded.svg" alt="Poster Max folded into a tower" loading="lazy" /></div><h3>Folded: two sides</h3><p>Fold it into a slim tower with a screen on the front and the back, each showing its own picture.</p></div>
+        <div class="card feat"><div class="feat-art"><img src="/images/max_depth.svg" alt="Poster Max is 50 mm deep open and 110 mm folded" loading="lazy" /></div><h3>Ultra-thin aluminum</h3><p>Aviation-grade aluminum keeps it strong and helps it shed heat on long days. Just 50 mm deep open.</p></div>
+        <div class="card feat"><h3>Play it your way</h3><p>Send content over the network, Wi-Fi, USB, the mobile app or the cloud. Plug a laptop into either HDMI input for live video from your service.</p><div style="margin-top:14px"><span class="chip">LAN</span><span class="chip">Wi-Fi</span><span class="chip">USB</span><span class="chip">App</span><span class="chip">Cloud</span><span class="chip">4G (optional)</span></div></div>
+        <div class="card feat"><h3>Sound built in</h3><p>Two built-in speakers handle walk-in music and video. Use the 3.5 mm output to feed a bigger sound system.</p></div>
+        <div class="card feat"><div class="feat-art short"><img src="/images/max_wheels.svg" alt="360° heavy-duty wheels" loading="lazy" /></div><h3>Roll into place</h3><p>Four heavy-duty 360° wheels make it easy to move wherever it's needed.</p></div>
+      </div>
+      <div class="cloud-band dark" style="margin-top:48px">
+        <img src="/brand/Vistrel_Cloud_Full_Color_Dark.svg" alt="Vistrel Cloud" />
+        <div>
+          <h3>Open or folded, Vistrel Cloud knows</h3>
+          <p>Flip one switch in the app when you open or fold it. Open, the whole screen plays one playlist. Folded, the front and the back each get their own, like a welcome and check-in directions on the front and a thank-you on the back.</p>
+        </div>
+        <a href="/cloud/" class="btn btn-primary">See Vistrel Cloud</a>
+      </div>
+      <div style="margin-top:28px"><span class="chip">Stage backdrops</span><span class="chip">Lobbies and foyers</span><span class="chip">Conferences and events</span><span class="chip">Weddings and banquets</span><span class="chip">Schools</span><span class="chip">Retail and trade shows</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="specs">
+    <div class="wrap">
+      <span class="eyebrow">Specifications</span>
+      <h2>Vistrel Poster Max</h2>
+      <div class="table-scroll" style="margin-top:28px">
+        <table class="specs">
+          <thead><tr><th>Model</th><th>P2.5<small>VP-M25</small></th><th>P1.8<small>VP-M18</small></th></tr></thead>
+          <tbody>
+            {maxSpecs.map(([k, a, b]) => b ? (
+              <tr><td>{k}</td><td>{a}</td><td>{b}</td></tr>
+            ) : (
+              <tr><td>{k}</td><td colspan="2">{a}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Specifications are for reference only and may change without notice.</p>
+      <a href={downloads.maxSheet.href} class="btn btn-ghost" style="margin-top:12px" download>Download the Poster Max spec sheet (PDF, {downloads.maxSheet.size})</a>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap center">
+      <p class="lead" style="margin:0 auto 20px">Need something lighter that slips into any corner? The 80-inch <a href="/posters/essential/">Vistrel Poster Essential</a> weighs just 29 kg.</p>
+      <a href="/posters/#compare" class="btn btn-ghost">Compare the posters</a>
+    </div>
+  </section>
+
+  <CTA title="Find the right poster" text="Tell us about your space and how many screens you need. We'll recommend a model and send a quote." />
+</Base>

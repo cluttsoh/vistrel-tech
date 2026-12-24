@@ -1,0 +1,35 @@
+---
+// Hero for a single product page: breadcrumb, name, short pitch, buttons and a product picture.
+interface Props {
+  crumb: { href: string; label: string };
+  eyebrow: string;
+  title: string;
+  lead: string;
+  img: string;
+  imgAlt: string;
+  imgW?: number;
+  imgH?: number;
+  bare?: boolean;
+  topic: string;
+  sheet?: { href: string; size: string };
+  glow?: string;
+}
+const { crumb, eyebrow, title, lead, img, imgAlt, imgW, imgH, bare = false, topic, sheet, glow = '#00c6ff' } = Astro.props;
+---
+<section class="dark page-hero model-hero">
+  <div class="glow" style={`background:${glow};right:-220px;top:-260px`}></div>
+  <div class="wrap split">
+    <div>
+      <div class="crumbs"><a href={crumb.href}>{crumb.label}</a> / {title}</div>
+      <span class="eyebrow">{eyebrow}</span>
+      <h1>{title}</h1>
+      <p class="lead">{lead}</p>
+      <div class="btn-row">
+        <a href={`/contact/?topic=${topic}`} class="btn btn-primary">Get a quote</a>
+        {sheet && <a href={sheet.href} class="btn btn-ghost light" download>Download spec sheet (PDF, {sheet.size})</a>}
+      </div>
+      <slot />
+    </div>
+    <div class:list={['hero-img', { bare }]}><img src={img} alt={imgAlt} width={imgW} height={imgH} fetchpriority="high" /></div>
+  </div>
+</section>
