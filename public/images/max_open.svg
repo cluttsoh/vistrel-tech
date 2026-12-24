@@ -1,0 +1,15 @@
+<svg viewBox="0 0 300 460" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00C6FF"/><stop offset=".45" stop-color="#3B6BFF"/><stop offset=".8" stop-color="#9B4DFF"/><stop offset="1" stop-color="#FF3EC9"/></linearGradient>
+<linearGradient id="scr2" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#0A0F1A"/><stop offset="1" stop-color="#1A2440"/></linearGradient>
+<linearGradient id="wingL" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1F4FD8"/><stop offset="1" stop-color="#3B6BFF"/></linearGradient>
+<linearGradient id="wingR" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9B4DFF"/><stop offset="1" stop-color="#6A2FD0"/></linearGradient>
+<linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect x="20" y="10" width="260" height="390" rx="3" fill="#0A0F1A"/>
+<rect x="24" y="14" width="252" height="382" rx="1.5" fill="url(#scr)"/><g clip-path="none"><ellipse cx="200.39999999999998" cy="120.96000000000001" rx="95.76" ry="61.120000000000005" fill="#fff" opacity=".28" filter="url(#blur)"/>
+<ellipse cx="87.0" cy="289.03999999999996" rx="88.19999999999999" ry="53.480000000000004" fill="#FF3EC9" opacity=".45" filter="url(#blur)"/>
+<polygon points="24,224.10000000000002 276,82.75999999999999 276,113.32000000000001 24,266.12" fill="#fff" opacity=".12"/></g>
+<path d="M108 14v382M192 14v382" stroke="#0A0F1A" stroke-opacity=".18" stroke-width="1"/>
+<rect x="50.0" y="400" width="200" height="16" rx="3" fill="#1A1D24"/>
+<circle cx="62.0" cy="424" r="7" fill="#0A0F1A"/><circle cx="238.0" cy="424" r="7" fill="#0A0F1A"/></svg>

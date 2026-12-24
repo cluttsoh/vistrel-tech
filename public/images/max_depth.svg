@@ -1,0 +1,6 @@
+<svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg" font-family="Inter" font-size="12" font-weight="600" fill="#007A9E">
+<rect x="70" y="40" width="10" height="160" fill="#0A0F1A"/><path d="M62 28h26M62 22v12M88 22v12" stroke="#007A9E" stroke-width="1.4"/><text x="75" y="16" text-anchor="middle">50 mm</text>
+<text x="75" y="216" text-anchor="middle" fill="#6B7385" font-weight="500">Open</text>
+<rect x="190" y="40" width="7" height="160" fill="#0A0F1A"/><rect x="200" y="40" width="7" height="160" fill="#0A0F1A"/><rect x="210" y="40" width="7" height="160" fill="#0A0F1A"/>
+<path d="M188 28h31M188 22v12M219 22v12" stroke="#007A9E" stroke-width="1.4"/><text x="203" y="16" text-anchor="middle">110 mm</text>
+<text x="203" y="216" text-anchor="middle" fill="#6B7385" font-weight="500">Folded</text></svg>
