@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import CTA from '../components/CTA.astro';
 import PageHead from '../components/PageHead.astro';
+import { COMPANY } from '../site';
 ---
 <Base title="About Vistrel Visual" description="Vistrel Visual finds, tests and supports LED screens for churches and small businesses, so you don't have to take a chance on buying from an overseas factory yourself." crumbs={[{ href: '/about/', label: 'About' }]}>
   <PageHead title="We do the hard part so you don’t have to" lead="Vistrel Visual brings professional LED screens to churches and small businesses. We find good panels, test them ourselves and stand behind the ones we sell." />
@@ -38,6 +39,19 @@ import PageHead from '../components/PageHead.astro';
       <div>
         <p class="lead">Sanctuaries, lobbies, gyms, classrooms, conference rooms and storefronts. They’re usually run by busy staff and volunteers, not a full-time AV crew, so we look for screens that are easy to live with.</p>
         <p class="lead">Our <a href="/posters/">LED posters</a> come with <a href="/cloud/">Vistrel Cloud</a>, an app anyone on your team can use. Our <a href="/walls/">LED walls</a> work with the technology you already own.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="paper w sec">
+    <div class="aside">
+      <h2>Vistrel Visual at a glance</h2>
+      <div class="rows">
+        <div><h3>What we sell</h3><p>LED posters (<a href="/posters/max/">Poster Max</a>, <a href="/posters/essential/">Poster Essential</a> and <a href="/posters/pro/">Poster Pro</a>) and indoor LED walls (<a href="/walls/essential/">Wall Essential</a>, <a href="/walls/pro/">Wall Pro</a> and <a href="/walls/tour/">Wall Tour</a>).</p></div>
+        <div><h3>Who it’s for</h3><p>Churches first, along with schools and businesses.</p></div>
+        <div><h3>What we do</h3><p>We help you plan the screen, then deliver it, <a href="/installation/">install it</a> and train your team.</p></div>
+        <div><h3>How the screens are run</h3><p>Every Vistrel poster comes with <a href="/cloud/">Vistrel Cloud</a>, our app for posters. LED walls use a NovaStar processor and work with ProPresenter and most other presentation software.</p></div>
+        <div><h3>Who we are</h3><p>Vistrel Visual is a {COMPANY.legalName} brand, based in {COMPANY.address.addressLocality}, Ohio.</p></div>
       </div>
     </div>
   </section>
