@@ -1,76 +1,77 @@
 ---
 import { nav, APP_URL } from '../site';
+interface Props { overlay?: boolean }
+const { overlay = false } = Astro.props;
 const path = Astro.url.pathname;
 ---
-<header class="site-header">
-  <div class="wrap bar">
-    <a href="/" class="brand" aria-label="Vistrel Visual home">
-      <img src="/brand/Vistrel_Visual_Full_Color_Dark.svg" alt="Vistrel Visual" width="180" height="43" />
-    </a>
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu" />
-    <label for="nav-toggle" class="burger" aria-hidden="true"><span></span><span></span><span></span></label>
+<header class:list={['top w', { overlay }]}>
+  <a class="logo" href="/" aria-label="Vistrel Visual home"><img src="/brand/Vistrel_Visual_Full_Color_Dark.svg" alt="Vistrel Visual" width="142" height="34" /></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span>Menu</button>
+  <div class="menu" id="menu">
     <nav aria-label="Main">
-      <ul>
-        {nav.map((item) => (
-          <li class:list={{ 'has-menu': item.children }}>
-            <a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined}>{item.label}{item.children && <span class="caret" aria-hidden="true">▾</span>}</a>
-            {item.children && (
-              <div class="menu">
-                {item.children.map((c) => (
-                  <a href={c.href} class:list={{ sub: true, all: !c.note }}>
-                    <b>{c.label}</b>{c.note && <small>{c.note}</small>}
-                  </a>
-                ))}
-              </div>
-            )}
-          </li>
-        ))}
-      </ul>
-      <div class="actions">
-        <a href="/contact/" class="btn btn-ghost on-dark sm">Get a quote</a>
-        <a href={APP_URL} class="btn btn-primary sm">Log in</a>
-      </div>
+      {nav.map((item) => (
+        <div class:list={['item', { has: item.children }]}>
+          <a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined}>{item.label}</a>
+          {item.children && (
+            <div class="drop">
+              {item.children.map((c) => <a href={c.href}><b>{c.label}</b>{c.note && <small>{c.note}</small>}</a>)}
+            </div>
+          )}
+        </div>
+      ))}
     </nav>
+    <div class="acts">
+      <a class="login" href={APP_URL}>Log in</a>
+      <a class="btn sm" href="/contact/">Get a quote</a>
+    </div>
   </div>
 </header>
 
-<style>
-  .site-header { position: sticky; top: 0; z-index: 50; background: rgba(10, 15, 26, .94); backdrop-filter: blur(12px); border-bottom: 1px solid #1f2a40; }
-  .bar { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 24px; }
-  .brand img { height: 38px; width: auto; }
-  nav { display: flex; align-items: center; gap: 28px; }
-  ul { list-style: none; display: flex; gap: 26px; margin: 0; padding: 0; }
-  nav ul a { color: #c9cedb; text-decoration: none; font-family: var(--head); font-weight: 600; font-size: .92rem; padding: 6px 0; border-bottom: 2px solid transparent; }
-  nav ul a:hover, nav ul a[aria-current='page'] { color: #fff; border-bottom-color: var(--cyan); }
-  .actions { display: flex; gap: 10px; }
-  .sm { padding: 9px 18px; font-size: .88rem; }
-  .nav-toggle, .burger { display: none; }
-  .has-menu { position: relative; }
-  .caret { font-size: .7rem; margin-left: 5px; opacity: .7; }
-  .menu { display: none; position: absolute; top: 100%; left: -18px; padding-top: 14px; min-width: 270px; }
-  .menu::before { content: ''; position: absolute; inset: 14px 0 0; background: #121a2b; border: 1px solid #26324d; border-radius: 14px; box-shadow: 0 20px 40px rgba(0, 0, 0, .4); }
-  .has-menu:hover .menu, .has-menu:focus-within .menu { display: block; }
-  nav ul .menu a.sub { position: relative; display: block; padding: 11px 18px; border: 0; color: #e3e7f0; font-weight: 600; }
-  nav ul .menu a.sub:first-of-type { margin-top: 8px; }
-  nav ul .menu a.sub:last-of-type { margin-bottom: 8px; }
-  nav ul .menu a.sub small { display: block; font-family: var(--body); font-weight: 400; color: #8d96aa; font-size: .8rem; margin-top: 2px; }
-  nav ul .menu a.sub:hover { color: #fff; background: rgba(0, 198, 255, .08); }
-  nav ul .menu a.sub.all { color: var(--cyan); border-top: 1px solid #26324d; }
+<script>
+  const btn = document.querySelector<HTMLButtonElement>('.burger')!;
+  const top = btn.closest('.top')!;
+  const set = (open: boolean) => { btn.setAttribute('aria-expanded', String(open)); top.classList.toggle('open', open); };
+  btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && top.classList.contains('open')) { set(false); btn.focus(); } });
+</script>
 
-  @media (max-width: 1020px) {
-    .burger { display: flex; flex-direction: column; gap: 5px; cursor: pointer; padding: 10px; }
-    .burger span { width: 24px; height: 2px; background: #fff; border-radius: 2px; }
-    nav { display: none; position: absolute; top: 72px; left: 0; right: 0; background: var(--midnight); flex-direction: column; align-items: stretch; padding: 16px 24px 28px; border-bottom: 1px solid #1f2a40; gap: 18px; }
-    ul { flex-direction: column; gap: 4px; }
-    nav ul a { display: block; padding: 12px 0; font-size: 1.05rem; }
-    .caret { display: none; }
-    .menu { display: block; position: static; padding: 0 0 6px 14px; min-width: 0; }
-    .menu::before { display: none; }
-    nav ul .menu a.sub { padding: 8px 0; font-size: .95rem; }
-    nav ul .menu a.sub:first-of-type { margin-top: 0; }
-    nav ul .menu a.sub.all { border: 0; }
-    nav { max-height: calc(100vh - 72px); overflow-y: auto; }
-    .nav-toggle:checked ~ nav { display: flex; }
-    .actions .btn { flex: 1; justify-content: center; }
+<style>
+  .top { display: flex; align-items: center; gap: 36px; padding-block: 22px; font-size: 16px; color: #ece6de; position: relative; z-index: 20; }
+  .overlay { position: absolute; left: 0; right: 0; top: 0; }
+  .logo img { height: 34px; width: auto; }
+  .menu { display: flex; flex: 1; align-items: center; justify-content: space-between; gap: 28px; }
+  nav { display: flex; gap: 28px; }
+  .top a { text-decoration: none; }
+  .item > a { display: block; padding: 10px 0; white-space: nowrap; }
+  .item > a:hover, .login:hover { color: #fff; }
+  .item > a[aria-current] { box-shadow: inset 0 -2px 0 #8b8075; color: #fff; }
+  .acts { display: flex; align-items: center; gap: 22px; white-space: nowrap; }
+  .item { position: relative; }
+  .drop { position: absolute; top: 100%; left: -20px; min-width: 270px; background: var(--panel); border: 1px solid var(--rule-soft); padding: 10px 0; visibility: hidden; opacity: 0; transition: opacity .12s; }
+  .has:hover .drop, .has:focus-within .drop { visibility: visible; opacity: 1; }
+  .drop a { display: block; padding: 10px 20px; line-height: 1.35; }
+  .drop a:hover { background: #272120; }
+  .drop b { display: block; }
+  .drop small { color: var(--soft); font-size: 15px; }
+  .burger { display: none; }
+
+  @media (max-width: 960px) {
+    .top { padding-block: 16px; justify-content: space-between; flex-wrap: wrap; gap: 0 16px; }
+    .logo img { height: 30px; }
+    .burger { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 0; background: none; border: 0; color: inherit; font: inherit; font-weight: 600; }
+    .bars { width: 24px; height: 10px; border-block: 2px solid; }
+    .open .bars { height: 0; border-bottom: 0; }
+    .menu { display: none; }
+    .top.open { background: var(--bg); }
+    .open .menu { display: block; flex: 1 0 100%; padding: 14px 0 20px; }
+    nav { display: block; }
+    .item { border-top: 1px solid var(--rule-soft); padding: 8px 0; }
+    .item > a { font-size: 20px; font-weight: 600; color: var(--bright); }
+    .item > a[aria-current] { box-shadow: none; }
+    .drop { position: static; visibility: visible; opacity: 1; background: none; border: 0; padding: 0 0 8px; min-width: 0; }
+    .drop a { padding: 9px 0; }
+    .drop b { font-weight: 500; }
+    .drop a:hover { background: none; }
+    .acts { border-top: 1px solid var(--rule-soft); padding-top: 20px; justify-content: space-between; }
   }
 </style>

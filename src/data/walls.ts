@@ -14,8 +14,8 @@ export const essRows: [string, ...string[]][] = [
 ];
 export const essShared: [string, string][] = [
   ['Panel size', '500 × 500 × 65 mm or 500 × 1000 × 65 mm'],
-  ['Panel weight', '500 × 500: 6.1 kg · 500 × 1000: 11.5 kg'],
-  ['Panel material', 'Die-cast aluminium'],
+  ['Panel weight', '500 × 500: 6.1 kg (13.4 lb) · 500 × 1000: 11.5 kg (25.4 lb)'],
+  ['Panel material', 'Die-cast aluminum'],
   ['Refresh rate', '3840 Hz or higher'],
   ['Communication', 'CAT5'],
   ['Corners', 'Custom 45° panels for seamless corners'],
@@ -42,10 +42,10 @@ export const proRows: [string, ...string[]][] = [
 ];
 export const proShared: [string, string][] = [
   ['Refresh rate', '3840 Hz / 7680 Hz'],
-  ['Grey scale', '14 to 16 bit'],
-  ['Colour temperature', '6500 to 9500 K'],
-  ['Panel weight', '500 × 500: 4.9 kg · 500 × 1000: 9.2 kg (±10%)'],
-  ['Panel material', 'Die-cast aluminium'],
+  ['Gray scale', '14 to 16 bit'],
+  ['Color temperature', '6500 to 9500 K'],
+  ['Panel weight', '500 × 500: 4.9 kg (10.8 lb) · 500 × 1000: 9.2 kg (20.3 lb) (±10%)'],
+  ['Panel material', 'Die-cast aluminum'],
   ['Power, max / average', '580 W/m² / 290 W/m²'],
   ['Viewing angle', 'H 160° / V 140°'],
   ['Input voltage', 'AC 100 to 240 V, 50/60 Hz'],
@@ -68,7 +68,7 @@ export const tourRows: [string, ...string[]][] = [
   ['Viewing angle (H / V)', 'Up to 170° / 170°', '160° / 120°'],
   ['Contrast', '5,000:1 to 10,000:1', '5,000:1 to 8,000:1'],
   ['Power, max / average (W/m²)', '450 to 600 / 150 to 200', '450 to 580 / 150 to 200'],
-  ['Panel weight', '6.4 to 6.6 kg', '6 kg'],
+  ['Panel weight', '6.4 to 6.6 kg (14.1 to 14.6 lb)', '6 kg (13.2 lb)'],
 ];
 export const tourShared: [string, string][] = [
   ['Panel size', '500 × 500 × 71 mm'],

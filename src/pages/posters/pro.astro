@@ -1,0 +1,66 @@
+---
+import Base from '../../layouts/Base.astro';
+import CTA from '../../components/CTA.astro';
+import CloudBand from '../../components/CloudBand.astro';
+import ModelHero from '../../components/ModelHero.astro';
+import Specs from '../../components/Specs.astro';
+
+const specs: string[][] = [
+  ['Pixel pitch', '1.25 mm', '1.538 mm', '1.86 mm'],
+  ['Resolution', '512 × 1536', '416 × 1248', 'Ask us'],
+  ['LED type', 'GOB (SMD1212)'],
+  ['Screen size', '640 × 1920 mm (80 in)'],
+  ['Panel size', '655 × 1936 × 45 mm'],
+  ['Brightness', '800 nits or more'],
+  ['Refresh rate', '3840 Hz'],
+  ['Gray scale', '16 bit'],
+  ['Viewing angle', '160° horizontal and vertical'],
+  ['Module size', '320 × 160 mm'],
+  ['Cabinet', 'Die-cast aluminum'],
+  ['Maximum / average power', '500 W / 250 W (one standard 120 V circuit)'],
+  ['Input voltage', '100 to 240 V AC'],
+  ['Folding', 'Folds to 173° on magnetic hinges, no screws'],
+  ['Service', 'Entirely from the front'],
+  ['LED lifespan', '100,000 hours'],
+  ['Operating range', '−30 to 65 °C, 10 to 90% humidity'],
+  ['Control', 'NovaStar player, managed with Vistrel Cloud'],
+];
+---
+<Base title="Vistrel Poster Pro: Fine-Pitch 80-Inch LED Poster" description="Vistrel Poster Pro: a fine-pitch 80-inch LED poster down to 1.25 mm, 800 nits and 16-bit gray scale, with front service and magnetic folding hinges, managed with Vistrel Cloud." crumbs={[{ href: '/posters/', label: 'LED posters' }, { href: '/posters/pro/', label: 'Vistrel Poster Pro' }]}>
+  <ModelHero
+    crumb={{ href: '/posters/', label: 'LED posters' }}
+    title="Vistrel Poster Pro"
+    lead="Our sharpest poster. The lights sit as close as 1.25 mm apart, so small text and photos still look clean when someone is standing right in front of it."
+    img="/images/posters/night.webp" imgAlt="Vistrel Poster Pro showing a night of worship graphic" imgW={595} imgH={1190}
+    topic="posters"
+  />
+
+  <section class="w">
+    <div class="facts">
+      <div><b>1.25 mm</b>finest pixel pitch</div>
+      <div><b>800 nits</b>or more, for sunny lobbies</div>
+      <div><b>16 bit</b>gray scale, for smooth color</div>
+      <div><b>1.8 in</b>deep (45 mm)</div>
+    </div>
+  </section>
+
+  <section class="w sec">
+    <h2>Why you might choose Pro</h2>
+    <div class="cols">
+      <div><h3>People stand close to it</h3><p>At P1.2 it has 512 × 1536 pixels, the most of any poster we sell. That matters by a coffee bar or a check-in desk.</p></div>
+      <div><h3>The lobby gets a lot of sun</h3><p>At 800 nits or more, it’s the brightest of our three main posters. The picture holds up from the side, too.</p></div>
+      <div><h3>You move it often</h3><p>It folds on magnetic hinges with no screws to undo. You can add a road case with a ramp, so one person can load it.</p></div>
+      <div><h3>It has to sit near a wall</h3><p>Every part is serviced from the front, so nobody has to pull it out to fix something.</p></div>
+      <div><h3>You want a wider picture later</h3><p>Stand several side by side and they join into one screen.</p></div>
+      <div><h3>You’d rather mount it</h3><p>The base comes off, and the screen can go on a wall.</p></div>
+    </div>
+  </section>
+
+  <CloudBand />
+
+  <Specs heads={[['P1.2', 'VP-P12'], ['P1.5', 'VP-P15'], ['P1.8', 'VP-P18']]} rows={specs} note="We’re still putting together a spec sheet for Poster Pro, so ask us if you need more detail.">
+    <p style="margin-top:28px">Want a screen that folds into two sides? Look at <a href="/posters/max/">Poster Max</a>, or <a href="/posters/#compare">compare all three posters</a>.</p>
+  </Specs>
+
+  <CTA title="Is Pro worth it for you?" text="Tell us how close people will be standing. If one of our other posters would look just as good there, we’ll say so." topic="posters" />
+</Base>

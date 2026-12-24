@@ -3,11 +3,11 @@ import type { Faq } from '../data/faqs';
 interface Props { title?: string; items: Faq[]; }
 const { title = 'Common questions', items } = Astro.props;
 ---
-<section class="section" id="questions">
-  <div class="wrap faq">
-    <h2>{title}</h2>
+<section class="w sec body" id="questions">
+  <h2>{title}</h2>
+  <div class="rows">
     {items.map((f) => (
-      <div class="faq-item">
+      <div>
         <h3>{f.q}</h3>
         <p set:html={f.a} />
       </div>
@@ -16,7 +16,5 @@ const { title = 'Common questions', items } = Astro.props;
 </section>
 
 <style>
-  .faq { max-width: 860px; }
-  .faq-item { padding: 22px 0; border-top: 1px solid var(--line); }
-  .faq-item p { margin: 0; }
+  .rows { margin-top: 44px; }
 </style>

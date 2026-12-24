@@ -4,135 +4,99 @@ import CTA from '../components/CTA.astro';
 import { APP_URL, downloads } from '../site';
 
 const tour = [
-  { img: 'home', eyebrow: 'Home', title: 'See every screen at a glance', text: "Home shows a live preview of every poster in your building, what each one is playing, and anything that needs you, like a screen that's gone offline or a volunteer's suggestion waiting for approval." },
-  { img: 'plan', eyebrow: 'Plan', title: 'Plan Sundays, seasons and special events', text: 'Build playlists once, then tell each screen when to play them. Christmas Eve takes over for its dates, Sunday morning runs every week, and a default loop makes sure no screen ever goes blank.' },
-  { img: 'editor', eyebrow: 'Create', title: 'Great-looking graphics, no designer needed', text: "Start from a template in your church's own colours and logo, change the words, and save. Every design is sized for your screens automatically. Or describe what you need in a sentence and let AI draft it." },
-  { img: 'emergency', eyebrow: 'Emergency', title: 'Take over every screen in about a minute', text: 'Send an emergency message to every poster, or just one campus, then go back to normal with one tap. Emergency messages never wait for approval.' },
-  { img: 'approvals', eyebrow: 'Team', title: 'Let volunteers help, safely', text: 'Invite your whole team. Volunteers can suggest graphics and playlist changes, and a staff member approves them with one tap before anything reaches a screen.' },
-  { img: 'reports', eyebrow: 'Reports', title: 'Know what played, where and when', text: 'See how often each graphic ran, on which screens and at what times. Share proof with ministry leaders and sponsors, or download it as a spreadsheet.' },
+  { img: 'home', alt: 'The home screen with a live preview of each poster', title: 'See every screen at once', text: 'The home page shows a live preview of every poster in your building and what it’s playing. If a screen goes offline or someone has suggested a graphic, you’ll see it here first.' },
+  { img: 'plan', alt: 'The planning page with playlists and schedules', title: 'Plan Sundays, seasons and one-off events', text: 'Build a playlist once and tell each screen when to play it. Christmas Eve can take over for its dates, Sunday morning can repeat every week, and a default loop fills the rest so a screen is never blank.' },
+  { img: 'editor', alt: 'The editor with a church graphic open', title: 'Make a graphic without a designer', text: 'Start from a template in your church’s colors with your logo, change the words and save. It’s sized for your screens automatically. You can also describe what you need in a sentence and let AI make a first draft.' },
+  { img: 'emergency', alt: 'The emergency message page', title: 'Reach the whole building in about a minute', text: 'Send an emergency message to every poster or to one campus, then go back to normal with one tap. Emergency messages never wait for approval.' },
+  { img: 'approvals', alt: 'The approvals page with a volunteer’s suggestion', title: 'Let volunteers help', text: 'Volunteers can suggest graphics and playlist changes. A staff member approves them before anything reaches a screen.' },
+  { img: 'reports', alt: 'A play report', title: 'Know what played and when', text: 'See how often each graphic ran, on which screens and at what times. You can share that with ministry leaders and sponsors, or download it as a spreadsheet.' },
 ];
 
-const features = [
-  ["Change what's showing", 'Swap a graphic or playlist on any screen in seconds, from a laptop or phone.'],
-  ['Plan ahead', 'Schedule weeks of content by day and time. Screens switch on their own.'],
-  ['Emergency message', 'Take over every screen at once with one tap, then go back to normal.'],
-  ['Screens side by side', 'Group posters together. Make one wide design and each screen shows its part.'],
-  ['Health and power', 'Offline alerts, live snapshots, brightness and automatic on and off times.'],
-  ['Approvals', 'Volunteers suggest graphics. Leaders approve before anything goes live.'],
-  ['Create in minutes', 'A built-in editor, seasonal template packs and AI that drafts a graphic from a sentence.'],
-  ['Bring your own', 'Import designs straight from Canva, or upload pictures and videos.'],
-  ['Every campus', 'Share one library across campuses, with play reports that show what ran and when.'],
+const also = [
+  ['Screens side by side', 'Group posters together, make one wide design, and each screen shows its part.'],
+  ['Power and brightness', 'Set brightness and automatic on and off times, and get an alert if a screen goes offline.'],
+  ['Your own artwork', 'Bring designs in from Canva, or upload pictures and videos.'],
+  ['Seasonal templates', 'Packs of ready-made graphics for the church year, there when you need them.'],
+  ['More than one campus', 'Share one library, and give people access to one campus or all of them.'],
 ];
 ---
 <Base title="Vistrel Cloud: Church Digital Signage App for LED Posters" description="Vistrel Cloud is the simple app for running your Vistrel LED posters. Change what's showing, plan weeks ahead, send emergency messages and let volunteers help, from any browser." crumbs={[{ href: '/cloud/', label: 'Vistrel Cloud' }]}>
-  <section class="dark page-hero">
-    <div class="glow" style="background:#3b6bff;left:-200px;top:-240px;opacity:.35"></div>
-    <div class="wrap">
-      <div class="cloud-hero">
-        <div>
-          <img src="/brand/Vistrel_Cloud_Full_Color_Dark.svg" alt="Vistrel Cloud" style="height:52px;width:auto;margin-bottom:34px" />
-          <span class="eyebrow">Included with every Vistrel poster</span>
-          <h1>Screen management for churches and beyond</h1>
-          <p class="lead">Change what's showing in seconds, plan weeks ahead and keep an eye on every Vistrel poster from a laptop, tablet or phone.</p>
-          <div class="btn-row">
-            <a href={APP_URL} class="btn btn-primary">Log in to Vistrel Cloud</a>
-            <a href="/contact/?topic=demo" class="btn btn-ghost">Ask for a demo</a>
-          </div>
-        </div>
-        <div class="devices">
-          <img class="laptop" src="/images/home.webp" alt="Vistrel Cloud home screen" />
-          <img class="phone" src="/images/phone_plan.webp" alt="Planning on a phone" />
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap center">
-      <span class="eyebrow">Built for the people who run Sunday</span>
-      <h2>Simple enough for five minutes before service</h2>
-      <p class="lead">Most screen software is made for IT teams. Vistrel Cloud is made for the staff member or volunteer who has five minutes before service. It runs in any web browser, there's nothing to install, and every change reaches your screens within about a minute.</p>
-    </div>
-  </section>
-
-  <section class="section soft" style="padding-top:72px">
-    <div class="wrap">
-      {tour.map((t, i) => (
-        <div class={`split tour ${i % 2 ? 'flip' : ''}`}>
-          <div class="shot"><img src={`/images/${t.img}.webp`} alt={t.title} loading="lazy" /></div>
-          <div>
-            <span class="eyebrow">{t.eyebrow}</span>
-            <h2 class="h2s">{t.title}</h2>
-            <p>{t.text}</p>
-          </div>
-        </div>
-      ))}
-    </div>
-  </section>
-
-  <section class="section dark">
-    <div class="wrap">
-      <div class="center" style="margin-bottom:44px">
-        <span class="eyebrow">Everything included</span>
-        <h2>Every screen, one simple app</h2>
-      </div>
-      <div class="grid g3">
-        {features.map(([t, b]) => (
-          <div class="card"><h3 style="color:var(--cyan)">{t}</h3><p>{b}</p></div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap split">
-      <div class="phones">
-        <img src="/images/phone_home.webp" alt="Vistrel Cloud home on a phone" width="640" height="1385" loading="lazy" />
-        <img src="/images/phone_emergency.webp" alt="Emergency message on a phone" width="640" height="1385" loading="lazy" />
+  <section class="w hero">
+    <div class="two">
+      <div>
+        <img class="logo" src="/brand/Vistrel_Cloud_Full_Color_Dark.svg" alt="Vistrel Cloud" />
+        <h1>Run your posters from your phone</h1>
       </div>
       <div>
-        <span class="eyebrow">On your phone</span>
-        <h2>In your pocket, not in an app store</h2>
-        <p>Vistrel Cloud works in the browser on any phone. Add it to your home screen for one-tap access, and get a notice when a screen goes offline or a suggestion needs approval.</p>
-        <span class="eyebrow" style="margin-top:28px">For churches and beyond</span>
-        <p>Vistrel Cloud is built for churches, and it's just as good for schools and businesses with posters across rooms and sites. Multi-campus churches can give people access to one campus or all of them.</p>
+        <p class="lead">Vistrel Cloud is the app that comes with every Vistrel poster. Change what’s showing, plan the next few weeks and keep an eye on your screens from a laptop, tablet or phone.</p>
+        <div class="row"><a class="btn" href="/contact/?topic=demo">Ask for a demo</a><a class="btn gh" href={APP_URL}>Log in</a></div>
+      </div>
+    </div>
+    <div class="app">
+      <img src="/images/home.webp" alt="Vistrel Cloud home screen with a live preview of every poster" width="1600" height="1000" fetchpriority="high" />
+      <img class="ph" src="/images/phone_plan.webp" alt="Planning on a phone" width="640" height="1385" />
+    </div>
+  </section>
+
+  <section class="w sec">
+    <div class="two">
+      <h2>Made for whoever has five minutes before service</h2>
+      <p class="lead">Most screen software is made for IT teams. We made this one for church staff and volunteers. It runs in a web browser, so there’s nothing to install, and changes reach your screens within about a minute.</p>
+    </div>
+  </section>
+
+  <section class="paper w tour">
+    {tour.map((t) => (
+      <div class="pic">
+        <img class="shot" src={`/images/${t.img}.webp`} alt={t.alt} width="1600" height="1000" loading="lazy" />
+        <div><h3>{t.title}</h3><p>{t.text}</p></div>
+      </div>
+    ))}
+  </section>
+
+  <section class="w sec">
+    <div class="aside">
+      <h2>It also does this</h2>
+      <div class="rows">
+        {also.map(([t, b]) => <div><h3>{t}</h3><p>{b}</p></div>)}
       </div>
     </div>
   </section>
 
-  <section class="section tight soft">
-    <div class="wrap login-band">
+  <section class="w sec flush">
+    <div class="phones">
       <div>
-        <h3>Already using Vistrel Cloud?</h3>
-        <p>Your church's account lives at app.vistrel.cloud.</p>
+        <h2>On your phone, without an app store</h2>
+        <p class="lead">Open it in your phone’s browser and add it to your home screen. It can send you a notice when a screen goes offline or something needs your approval.</p>
+        <p class="lead">We built it for churches first. It works just as well for schools and businesses with posters in more than one room or building.</p>
+        <a class="go" href={downloads.cloudBrochure.href} download>Download the brochure (PDF, {downloads.cloudBrochure.size})</a>
       </div>
-      <div class="btn-row" style="margin-top:0">
-        <a href={APP_URL} class="btn btn-blue">Log in</a>
-        <a href={downloads.cloudBrochure.href} class="btn btn-ghost" download>Download the brochure (PDF, {downloads.cloudBrochure.size})</a>
-      </div>
+      <img src="/images/phone_home.webp" alt="Vistrel Cloud home on a phone" width="640" height="1385" loading="lazy" />
+      <img src="/images/phone_emergency.webp" alt="Sending an emergency message from a phone" width="640" height="1385" loading="lazy" />
     </div>
   </section>
 
-  <CTA title="See it with your own screens" text="Vistrel Cloud comes with every Vistrel poster. Ask us for a demo and we'll walk you through it." />
+  <CTA title="Want to see it working?" text="Ask for a demo and we’ll walk you through it, using the kind of graphics your church would really put up." topic="cloud" />
 </Base>
 
 <style>
-  .cloud-hero { display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: center; }
-  @media (max-width: 960px) { .cloud-hero { grid-template-columns: 1fr; } }
-  .devices { position: relative; padding-bottom: 40px; }
-  .laptop { border-radius: 12px; border: 8px solid #1a2440; box-shadow: 0 30px 60px rgba(0, 0, 0, .5); }
-  .phone { position: absolute; right: -12px; bottom: 0; width: 25%; border-radius: 22px; border: 6px solid #0a0f1a; outline: 1px solid #2b3550; box-shadow: 0 20px 40px rgba(0, 0, 0, .5); }
-  .tour { margin-bottom: 88px; }
-  .tour:last-child { margin-bottom: 0; }
-  .split.tour { grid-template-columns: 1.25fr 1fr; }
-  .split.tour.flip { grid-template-columns: 1fr 1.25fr; }
-  @media (max-width: 860px) { .split.tour, .split.tour.flip { grid-template-columns: 1fr; } }
-  .shot img { border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 24px 50px rgba(10, 15, 26, .14); }
-  .h2s { font-size: clamp(1.5rem, 2.6vw, 2rem); }
-  .phones { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 440px; margin: 0 auto; width: 100%; }
-  .phones img { width: 100%; height: auto; border-radius: 26px; border: 7px solid #0a0f1a; box-shadow: 0 24px 50px rgba(10, 15, 26, .2); }
-  .phones img:last-child { margin-top: 48px; }
-  .login-band { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
-  .login-band h3 { margin-bottom: 4px; }
-  .login-band p { margin: 0; }
+  .hero { padding-top: clamp(36px, 4vw, 64px); }
+  .logo { height: 44px; width: auto; margin-bottom: 32px; }
+  .hero h1 { max-width: 14ch; }
+  .app { position: relative; margin-top: 56px; padding-bottom: 40px; }
+  .app > img:first-child { width: 88%; border-radius: 10px; }
+  .app .ph { position: absolute; right: 0; bottom: 0; width: 18%; border-radius: 22px; outline: 7px solid var(--bg); }
+  .tour { padding-block: clamp(24px, 3vw, 48px); }
+  .tour .pic:first-child { border-top: 0; }
+  .phones { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; align-items: center; }
+  .phones > div { padding-right: 48px; }
+  .phones h2 { margin-bottom: 24px; }
+  .phones .go { margin-top: 24px; }
+  .phones img { border-radius: 26px; width: 100%; max-width: 300px; }
+  @media (max-width: 860px) {
+    .app > img:first-child { width: 100%; }
+    .app .ph { width: 28%; right: 7px; }
+    .phones { grid-template-columns: 1fr 1fr; gap: 20px; }
+    .phones > div { grid-column: 1 / -1; padding-right: 0; }
+  }
 </style>

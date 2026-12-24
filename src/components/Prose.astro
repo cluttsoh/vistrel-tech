@@ -1,0 +1,20 @@
+---
+// Long reading text on a light page: guides, privacy, terms.
+---
+<section class="paper w sec prose body"><div><slot /></div></section>
+
+<style>
+  .prose { padding-block: clamp(48px, 6vw, 96px); font-size: 19px; line-height: 1.62; }
+  .prose > div { max-width: 760px; }
+  .prose :global(p), .prose :global(ul), .prose :global(ol), .prose :global(.scroll) { margin-bottom: 1.1em; }
+  .prose :global(h2) { font-size: clamp(25px, 2.1vw, 32px); margin: 1.9em 0 .6em; }
+  .prose :global(ul), .prose :global(ol) { padding-left: 1.3em; }
+  .prose :global(ul) { list-style: disc; }
+  .prose :global(ol) { list-style: decimal; }
+  .prose :global(li) { margin-bottom: .45em; padding-left: .2em; }
+  .prose :global(table) { display: block; overflow-x: auto; min-width: 0; margin-bottom: 1.6em; }
+  .prose :global(th), .prose :global(td) { min-width: 130px; }
+  .prose :global(thead th) { font-size: 17px; }
+  .prose :global(tbody td:first-child) { font-weight: 600; }
+  .prose :global(.answer) { font-size: 22px; line-height: 1.5; color: var(--paper-ink); padding-bottom: 1.4em; border-bottom: 1px solid var(--paper-rule); }
+</style>

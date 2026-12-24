@@ -70,4 +70,4 @@ Have an electrician size the circuits for maximum power, not average. Have a str
 4. Windows or stage lights that shine on it
 5. The computer and software you use for lyrics and slides
 
-Send us those five things and we can suggest a size, a pitch and a layout. You can also [compare our three LED walls](/walls/#compare-table) side by side.
+Send us those five things and we can suggest a size, a pitch and a layout. You can also [compare our three LED walls](/walls/#compare) side by side.

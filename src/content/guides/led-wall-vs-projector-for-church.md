@@ -42,7 +42,7 @@ If the picture is only a little dim, try a brighter projector or a better screen
 
 ## What changes for your volunteers
 
-Very little. The computer that runs your lyrics and slides stays the same. It sends the picture to a NovaStar processor instead of a projector, and the processor spreads it across the panels. ProPresenter and other presentation software keep working the way your team already knows.
+Very little. The computer that runs your lyrics and slides stays the same. It sends the picture to a NovaStar processor instead of a projector, and the processor spreads it across the panels. ProPresenter, or whatever you use now, keeps working the way your team already knows.
 
 You will probably want to rework your slide templates. Large white backgrounds that look fine on a projector can be uncomfortably bright on LED. Dark backgrounds with light text usually work better.
 

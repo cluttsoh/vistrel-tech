@@ -1,6 +1,0 @@
-<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
-<rect x="30" y="40" width="240" height="34" rx="6" fill="#1A1D24"/><rect x="30" y="40" width="240" height="6" rx="3" fill="#2B3040"/>
-<g transform="translate(70 74)"><rect x="-10" y="0" width="20" height="18" fill="#2B3040"/><circle cx="0" cy="40" r="22" fill="#0A0F1A"/><circle cx="0" cy="40" r="7" fill="#6B7385"/></g>
-<g transform="translate(230 74)"><rect x="-10" y="0" width="20" height="18" fill="#2B3040"/><circle cx="0" cy="40" r="22" fill="#0A0F1A"/><circle cx="0" cy="40" r="7" fill="#6B7385"/></g>
-<path d="M195 170a40 12 0 1 0 70 0" fill="none" stroke="#00C6FF" stroke-width="2" stroke-dasharray="5 4"/><path d="M262 164l4 7-8 1" fill="none" stroke="#00C6FF" stroke-width="2"/>
-<text x="230" y="194" text-anchor="middle" font-family="Inter" font-weight="700" font-size="13" fill="#007A9E">360°</text></svg>

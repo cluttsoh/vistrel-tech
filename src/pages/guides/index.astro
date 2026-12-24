@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import CTA from '../../components/CTA.astro';
+import PageHead from '../../components/PageHead.astro';
 const guides = (await getCollection('guides')).sort((a, b) => a.data.order - b.data.order);
 ---
 <Base
@@ -9,22 +10,17 @@ const guides = (await getCollection('guides')).sort((a, b) => a.data.order - b.d
   description="Plain-English guides to buying LED screens for a church: wall size and pixel pitch, what drives cost, LED or projector, and lobby signage."
   crumbs={[{ href: '/guides/', label: 'Guides' }]}
 >
-  <section class="dark page-hero" style="padding:90px 0 56px">
-    <div class="wrap">
-      <span class="eyebrow">Guides</span>
-      <h1>Choosing an LED screen for your church</h1>
-      <p class="lead">Straight answers to the questions churches ask before they buy, with real sizes, weights and power figures.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap grid g2">
-      {guides.map((g) => (
-        <div class="card">
-          <h2 style="font-size:1.4rem"><a href={`/guides/${g.id}/`}>{g.data.title}</a></h2>
-          <p>{g.data.description}</p>
-        </div>
-      ))}
+  <PageHead title="Choosing an LED screen for your church" lead="Answers to the questions churches ask before they buy, with real sizes, weights and power figures." />
+  <section class="w list">
+    <div class="rows">
+      {guides.map((g) => <a href={`/guides/${g.id}/`}><h2>{g.data.title}</h2><p>{g.data.description}</p></a>)}
     </div>
   </section>
   <CTA />
 </Base>
+
+<style>
+  .list { padding-bottom: 24px; }
+  h2 { font-size: clamp(22px, 1.9vw, 30px); line-height: 1.2; }
+  .rows > a:hover h2 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+</style>

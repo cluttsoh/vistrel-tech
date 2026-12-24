@@ -1,91 +1,73 @@
 ---
 import Base from '../layouts/Base.astro';
 import CTA from '../components/CTA.astro';
-
-const steps = [
-  ['Plan', 'Tell us about the room, the viewing distance and what you want to show. We help you pick the right screen, pixel pitch and size.'],
-  ['Quote', 'You get a clear quote for the screens, mounting and installation, so there are no surprises.'],
-  ['Install', 'We deliver and set up your posters or build your wall, connect it to your network or presentation system and test it.'],
-  ['Train', 'We show your team how to run everything, from changing a poster in Vistrel Cloud to running the wall from your service computer.'],
-];
+import PageHead from '../components/PageHead.astro';
 ---
-<Base title="Church LED Wall Installation and Setup" description="Planning, installation and training for church LED walls and LED posters: how we choose the screen, build it, connect it to your software and teach your team." crumbs={[{ href: '/installation/', label: 'Installation' }]}>
-  <section class="dark page-hero">
-    <div class="glow" style="background:#9b4dff;right:-240px;top:-260px"></div>
-    <div class="wrap">
-      <span class="eyebrow">Installation and setup</span>
-      <h1>From first idea to first Sunday</h1>
-      <p class="lead">A great screen in the wrong spot is a wasted screen. We help you plan the right setup, install it properly and get your team confident running it.</p>
-      <div class="btn-row"><a href="/contact/?topic=installation" class="btn btn-primary">Talk to us about your space</a></div>
-      <div class="hero-photo"><img src="/images/install/stage-hung.webp" alt="A large LED wall flown above a church stage during installation" width="1600" height="1000" /></div>
-    </div>
-  </section>
+<Base title="Church LED Wall Installation and Setup" description="Planning, installation and training for church LED walls and LED posters: how we choose the screen, build it, connect it to your equipment and teach your team." crumbs={[{ href: '/installation/', label: 'Installation' }]}>
+  <PageHead title="From the first idea to the first Sunday" lead="A good screen in the wrong spot doesn’t help anyone. We’ll plan it with you, put it in properly and stay until your team is comfortable running it.">
+    <div class="row"><a class="btn" href="/contact/?topic=installation">Tell us about your space</a></div>
+  </PageHead>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="grid g4">
-        {steps.map(([t, b], i) => (
-          <div class="card step">
-            <div class="num">{String(i + 1).padStart(2, '0')}</div>
-            <h3>{t}</h3>
-            <p>{b}</p>
-          </div>
-        ))}
+  <img class="full lead-photo" src="/images/install/stage-hung.webp" alt="A large LED wall hung above a church stage during installation" width="1600" height="1000" fetchpriority="high" />
+
+  <section class="w sec">
+    <div class="aside">
+      <h2>How it works</h2>
+      <div class="rows">
+        <div><h3>1. We plan it with you</h3><p>Tell us about the room, how far away people sit and what you want to show. We’ll help you settle on the screen, the size and the pixel pitch.</p></div>
+        <div><h3>2. You get a clear quote</h3><p>It covers the screens, the mounting and the installation, so you aren’t surprised later.</p></div>
+        <div><h3>3. We install and test it</h3><p>We deliver and set up your posters or build your wall, connect it to your equipment and make sure everything works.</p></div>
+        <div><h3>4. We train your team</h3><p>We’ll show your people how to run it, from changing a poster on a phone to running the wall during a service.</p></div>
       </div>
     </div>
   </section>
 
-
-  <section class="section dark">
-    <div class="wrap">
-      <span class="eyebrow">From our installs</span>
-      <h2 style="margin-bottom:36px">Real rooms, real walls</h2>
-      <div class="gallery">
-        <figure class="big"><img src="/images/install/stage-frame.webp" alt="LED wall frame and modules going up on a church stage" loading="lazy" width="1600" height="1000" /><figcaption>The frame goes up and every panel is wired and mapped.</figcaption></figure>
-        <figure><img src="/images/install/stage-test.webp" alt="Full-stage LED wall showing colour test bars" loading="lazy" width="1600" height="1000" /><figcaption>Colour and brightness checked across the whole wall.</figcaption></figure>
-        <figure><img src="/images/install/worship-room.webp" alt="LED wall being mapped in a worship room" loading="lazy" width="1600" height="1000" /><figcaption>Each panel mapped in the processor before the first service.</figcaption></figure>
-        <figure class="big"><img src="/images/install/wall-gym.webp" alt="Wall-mounted LED display in a church gym" loading="lazy" width="1600" height="1000" /><figcaption>Wall-mounted in a gym for games, events and announcements.</figcaption></figure>
-      </div>
+  <section class="w sec flush">
+    <h2>From our installs</h2>
+    <div class="gallery">
+      <figure><img src="/images/install/stage-frame.webp" alt="LED wall frame and modules going up on a church stage" loading="lazy" width="1600" height="1000" /><figcaption>The frame goes up, then the panels are wired and mapped.</figcaption></figure>
+      <figure><img src="/images/install/stage-test.webp" alt="Full-stage LED wall showing color test bars" loading="lazy" width="1600" height="1000" /><figcaption>Checking color and brightness across the whole wall.</figcaption></figure>
+      <figure><img src="/images/install/worship-room.webp" alt="LED wall being mapped in a worship room" loading="lazy" width="1600" height="1000" /><figcaption>Mapping each panel in the processor before the first service.</figcaption></figure>
+      <figure><img src="/images/install/wall-gym.webp" alt="Wall-mounted LED display in a church gym" loading="lazy" width="1600" height="1000" /><figcaption>Mounted in a gym for games, events and announcements.</figcaption></figure>
     </div>
   </section>
 
-  <section class="section soft">
-    <div class="wrap grid g2">
-      <div class="card">
-        <span class="eyebrow">LED posters</span>
-        <h3>Roll in, plug in, go</h3>
-        <ul class="check">
-          <li>Free-standing on a wheeled base, no wall mounting needed</li>
-          <li>Connects over your network, Wi-Fi or mobile data</li>
-          <li>Set up in Vistrel Cloud with your church's logo and colours</li>
-          <li>Splice up to six posters for one wide picture</li>
+  <section class="paper w sec body">
+    <div class="split">
+      <div>
+        <h2>Posters are quick</h2>
+        <ul>
+          <li>They stand on a wheeled base, so nothing gets mounted</li>
+          <li>They connect over your network, Wi-Fi or mobile data</li>
+          <li>We set up Vistrel Cloud with your logo and colors</li>
+          <li>Up to six can be linked into one wide picture</li>
         </ul>
-        <a href="/posters/">See the posters →</a>
+        <a class="btn gh" href="/posters/">See the posters</a>
       </div>
-      <div class="card">
-        <span class="eyebrow">LED walls</span>
-        <h3>Built for your stage</h3>
-        <ul class="check">
-          <li>Wall size, pixel pitch and layout planned with you</li>
-          <li>Fixed, hung, flown, stacked or curved</li>
-          <li>NovaStar processor set up and mapped</li>
-          <li>Connected to ProPresenter or your presentation software</li>
+      <div>
+        <h2>Walls take more planning</h2>
+        <ul>
+          <li>We work out the size, pixel pitch and layout with you</li>
+          <li>They can be fixed, hung, flown, stacked or curved</li>
+          <li>We set up and map the NovaStar processor</li>
+          <li>We connect it to the technology you already own</li>
         </ul>
-        <a href="/walls/">See the walls →</a>
+        <a class="btn gh" href="/walls/">See the walls</a>
       </div>
     </div>
   </section>
 
-  <CTA title="Let's plan your space" text="Share a few photos and measurements of the room and we'll come back with ideas and a quote." />
+  <CTA title="Show us the room" text="A few photos and rough measurements are enough to get started. We’ll come back with ideas and a quote." topic="installation" />
 </Base>
 
 <style>
-  .hero-photo { margin-top: 56px; border-radius: 18px; overflow: hidden; border: 1px solid var(--midnight-line); }
-  .hero-photo img { width: 100%; height: auto; }
-  .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-  .gallery figure { margin: 0; border-radius: 14px; overflow: hidden; background: var(--midnight-2); border: 1px solid var(--midnight-line); }
-  .gallery img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
-  .gallery figcaption { padding: 14px 18px; font-size: .92rem; }
-  @media (max-width: 760px) { .gallery { grid-template-columns: 1fr; } }
-  .num { font-family: var(--head); font-weight: 800; font-size: 2.2rem; background: var(--spectrum); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 10px; }
+  .lead-photo { max-height: 860px; object-fit: cover; }
+  .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 24px; margin-top: 48px; }
+  .gallery img { width: 100%; }
+  figcaption { padding-top: 14px; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px 80px; }
+  .split h2 { font-size: clamp(27px, 2.7vw, 42px); }
+  .split ul { margin: 24px 0 32px; }
+  .split li { border-top: 1px solid var(--rule); padding: 14px 0; }
+  @media (max-width: 860px) { .gallery, .split { grid-template-columns: 1fr; } }
 </style>
