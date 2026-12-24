@@ -16,3 +16,10 @@
   for = "/_astro/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# One public address: send the Netlify address to the real domain. Deploy previews are not affected.
+[[redirects]]
+  from = "https://vistreltech.netlify.app/*"
+  to = "https://vistrel.tech/:splat"
+  status = 301
+  force = true
